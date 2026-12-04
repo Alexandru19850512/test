@@ -1,0 +1,44 @@
+name: Update EPG
+
+on:
+  schedule:
+    # Автоматическое обновление каждый день в 04:00 UTC
+    - cron: "0 4 * * *"
+  workflow_dispatch: # Кнопка ручного запуска "Run workflow"
+  push:
+    paths:
+      - "channels.csv" # Пересборка при обновлении списка каналов
+
+permissions:
+  contents: write
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Download previous epg.xml.gz for 3-day archive
+        continue-on-error: true
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh release download latest -p "epg.xml.gz"
+
+      - name: Build epg.xml.gz
+        run: python build_epg.py --csv channels.csv --output epg.xml.gz --refresh
+
+      - name: Upload (overwrite) epg.xml.gz in Release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          if gh release view latest >/dev/null 2>&1; then
+            gh release upload latest epg.xml.gz --clobber
+          else
+            gh release create latest epg.xml.gz --title "Latest EPG" --notes "Auto-updated EPG"
+          fi
