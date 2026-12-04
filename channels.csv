@@ -1,0 +1,677 @@
+﻿tvg_id,channel_name,group_title,tvg_name,tvg_logo,donor_source,donor_id,shift_hours
+pervy,Первый канал HD,Общероссийские,Первый канал HD,https://mvvv.eu/b/templates/ottch/pervyj.png,EPGX,pervy,0
+sts-int,СТС International,Общероссийские,СТС International,https://mvvv.eu/b/templates/ottch/sts-int.png,EPGX,sts-int,0
+sts,СТС HD,Общероссийские,СТС HD,https://mvvv.eu/b/templates/ottch/sts.png,EPGX,sts,0
+sts-love,СТС Love,Общероссийские,СТС Love,https://mvvv.eu/b/templates/ottch/sts-love.png,EPGX,sts-love,0
+tnt,ТНТ HD,Общероссийские,ТНТ HD,https://mvvv.eu/b/templates/ottch/tnt.png,EPGX,tnt,0
+tnt4,ТНТ4 HD,Общероссийские,ТНТ4 HD,https://mvvv.eu/b/templates/ottch/tnt4.png,EPGX,tnt4,0
+rentv,Рен ТВ HD,Общероссийские,Рен ТВ HD,https://mvvv.eu/b/templates/ottch/rentv.png,EPGX,rentv,0
+tv3-ru,ТВ3 HD,Общероссийские,ТВ3 HD,https://mvvv.eu/b/templates/ottch/tv3.png,EPGX,tv3-ru,0
+domashny,Домашний HD,Общероссийские,Домашний HD,https://mvvv.eu/b/templates/ottch/domashny.png,EPGX,domashny,0
+perec-int,Перец,Общероссийские,Перец,https://mvvv.eu/b/templates/ottch/perec.png,EPGX,perec-int,0
+5kanal-ru,Пятый канал,Общероссийские,Пятый канал,https://mvvv.eu/b/templates/ottch/5kanal-ru.png,EPGX,5kanal-ru,0
+zvezda,Звезда HD,Общероссийские,Звезда HD,https://mvvv.eu/b/templates/ottch/zvezda.png,EPGX,zvezda,0
+piatnica,Пятница! HD,Общероссийские,Пятница! HD,https://mvvv.eu/b/templates/ottch/pyatnica.png,EPGX,piatnica,0
+che,Че,Общероссийские,Че,https://mvvv.eu/b/templates/ottch/che.png,EPGX,che,0
+moskva-24,Москва-24,Общероссийские,Москва-24,https://mvvv.eu/b/templates/ottch/moskva-24.png,EPGX,moskva-24,0
+mir,Мир HD,Общероссийские,Мир HD,https://mvvv.eu/b/templates/ottch/mir.png,EPGX,mir,0
+yu,Ю,Общероссийские,Ю,https://mvvv.eu/b/templates/ottch/yu.png,EPGX,yu,0
+zvezda-plus,Звезда Плюс HD,Общероссийские,Звезда Плюс HD,https://mvvv.eu/b/templates/ottch/zvezda-plus.png,EPGX,zvezda-plus,0
+super,Суббота! HD,Общероссийские,Суббота! HD,https://mvvv.eu/b/templates/ottch/super.png,EPGX,super,0
+mir-24,Мир 24 HD,Общероссийские,Мир 24 HD,https://mvvv.eu/b/templates/ottch/mir24.png,EPGX,mir-24,0
+ntv,НТВ HD,Общероссийские,НТВ HD,https://mvvv.eu/b/templates/ottch/ntv-white.png,EPGX,ntv,0
+ntv-mir,НТВ-Мир,Общероссийские,НТВ-Мир,https://mvvv.eu/b/templates/ottch/ntv-mir.png,EPGX,ntv-mir,0
+tvcentr,ТВ Центр HD,Общероссийские,ТВ Центр HD,https://mvvv.eu/b/templates/ottch/tvcentr.png,EPGX,tvcentr,0
+rossia1,Россия 1 HD,Общероссийские,Россия 1 HD,https://mvvv.eu/b/templates/ottch/rossia-hd.png,EPGX,rossia1,0
+rossia-24,Россия 24,Общероссийские,Россия 24,https://mvvv.eu/b/templates/ottch/rossia24.png,EPGX,rossia-24,0
+kultura,Россия Культура HD,Общероссийские,Россия Культура HD,https://mvvv.eu/b/templates/ottch/kultura.png,EPGX,kultura,0
+doverie,Москва Доверие,Общероссийские,Москва Доверие,https://mvvv.eu/b/templates/ottch/doverie.png,EPGX,doverie,0
+sankt-peterburg,Санкт-Петербург HD,Общероссийские,Санкт-Петербург HD,https://mvvv.eu/b/templates/ottch/sankt-peterburg.png,EPGX,sankt-peterburg,0
+otr,ОТР HD,Общероссийские,ОТР HD,https://mvvv.eu/b/templates/ottch/otr_ru.png,EPGX,otr,0
+rtvi,RTVi,Общероссийские,RTVi,https://mvvv.eu/b/templates/ottch/rtvi.png,EPGX,rtvi,0
+nostalgia,Ностальгия,Общероссийские,Ностальгия,https://mvvv.eu/b/templates/ottch/nostalgia.png,EPGX,nostalgia,0
+8kanal-ru,8 канал,Общероссийские,8 канал,https://mvvv.eu/b/templates/ottch/8kanal-ru.png,EPGX,8kanal-ru,0
+volga,Волга,Общероссийские,Волга,https://mvvv.eu/b/templates/ottch/volga.png,EPGX,volga,0
+radost-moya,Радость моя,Общероссийские,Радость моя,https://mvvv.eu/b/templates/ottch/radost-moya.png,EPGX,radost-moya,0
+kaleydoskop-tv,Калейдоскоп ТВ,Общероссийские,Калейдоскоп ТВ,https://mvvv.eu/b/templates/ottch/kaleydoskop.png,EPGX,kaleydoskop-tv,0
+tnv-planeta,ТНВ-Планета,Общероссийские,ТНВ-Планета,https://mvvv.eu/b/templates/ottch/tnv-planeta.png,EPGX,tnv-planeta,0
+vmeste-rf,Вместе-РФ,Общероссийские,Вместе-РФ,https://mvvv.eu/b/templates/ottch/vmeste-rf.png,EPGX,vmeste-rf,0
+rtr-planeta-eu,РТР-Планета,Общероссийские,РТР-Планета,https://mvvv.eu/b/templates/ottch/rtr-planeta.png,EPGX,rtr-planeta-eu,0
+tolk,Толк,Общероссийские,Толк,https://mvvv.eu/b/templates/ottch/tolk.png,EPGX,tolk,0
+lipeckoe-vremia,Липецкое время,Общероссийские,Липецкое время,https://mvvv.eu/b/templates/ottch/lipeckoe-vremia.png,EPGX,lipeckoe-vremia,0
+myy,МЫ HD,Общероссийские,МЫ HD,https://mvvv.eu/b/templates/ottch/myy.png,EPGX,myy,0
+vsia-ufa,Вся Уфа,Общероссийские,Вся Уфа,https://mvvv.eu/b/templates/ottch/vsia-ufa.png,EPGX,vsia-ufa,0
+atv-media,АТВ-Медиа,Общероссийские,АТВ-Медиа,https://mvvv.eu/b/templates/ottch/atv-media.jpg,EPGX,atv-media,0
+soyuz,Союз,Общероссийские,Союз,https://mvvv.eu/b/templates/ottch/soyuz.png,EPGX,soyuz,0
+spas,Спас,Общероссийские,Спас,https://mvvv.eu/b/templates/ottch/spas.png,EPGX,spas,0
+zhar-ptica,Жар Птица,Общероссийские,Жар Птица,https://mvvv.eu/b/templates/ottch/zhar-ptica.png,EPGX,zhar-ptica,0
+pervy-gorodskoy-omsk,Первый городской (Омск),Общероссийские,Первый городской (Омск),https://mvvv.eu/b/templates/ottch/pervy-gorodskoy-omsk.png,EPGX,pervy-gorodskoy-omsk,0
+dozhd,Дождь HD,Общероссийские,Дождь HD,https://mvvv.eu/b/templates/ottch/dozhd.png,EPGX,dozhd,0
+ruskorabl,Плюс Минус 16 HD,Общероссийские,Плюс Минус 16 HD,https://mvvv.eu/b/templates/ottch/ruskorabl.png,EPGX,ruskorabl,0
+tumenskoe-vremia,Тюменское время HD,Общероссийские,Тюменское время HD,https://mvvv.eu/b/templates/ottch/tumenskoe-vremia.png,EPGX,tumenskoe-vremia,0
+tvoya-tumen,TVоя Тюмень HD,Общероссийские,TVоя Тюмень HD,https://mvvv.eu/b/templates/ottch/tvoya-tumen.png,EPGX,tvoya-tumen,0
+kongresstv,Конгресс ТВ HD,Общероссийские,Конгресс ТВ HD,https://mvvv.eu/b/templates/ottch/kongresstv.png,EPGX,kongresstv,0
+kriminalnoe-hd,Криминальное HD,Общероссийские,Криминальное HD,https://mvvv.eu/b/templates/ottch/kriminalnoe.png,EPGX,kriminalnoe-hd,0
+rtd-ru,RT Д Русский HD,Общероссийские,RT Д Русский HD,https://mvvv.eu/b/templates/ottch/rtd-ru.png,EPGX,rtd-ru,0
+megapolis,Мегаполис HD,Общероссийские,Мегаполис HD,https://mvvv.eu/b/templates/ottch/megapolis.png,EPGX,megapolis,0
+bashkortostan24,Башкортостан 24 HD,Общероссийские,Башкортостан 24 HD,https://mvvv.eu/b/templates/ottch/bashkortostan24.png,EPGX,bashkortostan24,0
+sibir24,Сибирь 24 HD,Общероссийские,Сибирь 24 HD,https://mvvv.eu/b/templates/ottch/sibir24.png,EPGX,sibir24,0
+tnr24-nv,ТНР 24 (Нижневартовск) HD,Общероссийские,ТНР 24 (Нижневартовск) HD,https://mvvv.eu/b/templates/ottch/tnr24-nv.png,EPGX,tnr24-nv,0
+sochi24,Сочи 24 HD,Общероссийские,Сочи 24 HD,https://mvvv.eu/b/templates/ottch/sochi24.png,EPGX,sochi24,0
+svasist,Связист HD,Общероссийские,Связист HD,https://mvvv.eu/b/templates/ottch/svasist.png,,,0
+prnk-tv,Первый Российский Национальный канал HD,Общероссийские,Первый Российский Национальный канал HD,https://mvvv.eu/b/templates/ottch/prnk-tv.png,EPGX,prnk-tv,0
+saxa,Саха HD,Общероссийские,Саха HD,https://mvvv.eu/b/templates/ottch/saxa.png,EPGX,saxa,0
+yakutia24,Якутия 24 HD,Общероссийские,Якутия 24 HD,https://mvvv.eu/b/templates/ottch/yakutia24.png,EPGX,yakutia24,0
+ltv-lubercy,ЛТВ (Люберцы) HD,Общероссийские,ЛТВ (Люберцы) HD,https://mvvv.eu/b/templates/ottch/ltv-lubercy.png,EPGX,ltv-lubercy,0
+yamal-region,Ямал-Регион HD,Общероссийские,Ямал-Регион HD,https://mvvv.eu/b/templates/ottch/yamal-region.png,EPGX,yamal-region,0
+25-region-vladik,25 регион (Владивосток) HD,Общероссийские,25 регион (Владивосток) HD,https://mvvv.eu/b/templates/ottch/25-region-vladik.png,EPGX,25-region-vladik,0
+perpetmobile,Перпетуум Мобиле HD,Общероссийские,Перпетуум Мобиле HD,https://mvvv.eu/b/templates/ottch/perpetmobile.png,EPGX,perpetmobile,0
+26-region,26 регион HD HD,Общероссийские,26 регион HD HD,https://mvvv.eu/b/templates/ottch/26-region.png,EPGX,26-region,0
+sochi-live,Sochi Live HD,Общероссийские,Sochi Live HD,https://mvvv.eu/b/templates/ottch/sochi-live.png,,,0
+bst,БСТ HD,Общероссийские,БСТ HD,https://mvvv.eu/b/templates/ottch/bst.png,EPGX,bst,0
+mir-belogoria,Мир Белогорья HD,Общероссийские,Мир Белогорья HD,https://mvvv.eu/b/templates/ottch/mir-belogoria.png,EPGX,mir-belogoria,0
+nn-24,Нижний Новгород 24 HD,Общероссийские,Нижний Новгород 24 HD,https://mvvv.eu/b/templates/ottch/nn-24.png,EPGX,nn-24,0
+nntv,ННТВ HD,Общероссийские,ННТВ HD,https://mvvv.eu/b/templates/ottch/nntv.png,EPGX,nntv,0
+nts-irkutsk,НТС HD,Общероссийские,НТС HD,https://mvvv.eu/b/templates/ottch/nts-irkutsk.png,EPGX,nts-irkutsk,0
+tavria,Таврия HD,Общероссийские,Таврия HD,https://mvvv.eu/b/templates/ottch/tavria.png,EPGX,tavria,0
+teotv,ТЕО-ТВ HD,Общероссийские,ТЕО-ТВ HD,https://mvvv.eu/b/templates/ottch/teotv.png,EPGX,teotv,0
+inter-ua,Інтер HD,Общеукраинские,Інтер HD,https://mvvv.eu/b/templates/ottch/inter-ua.png,EPGX,inter-ua,0
+inter-plus-ua,Інтер+ HD,Общеукраинские,Інтер+ HD,https://mvvv.eu/b/templates/ottch/inter-plus-ua.png,EPGX,inter-plus-ua,0
+1plus1-ukraina,1+1 Україна HD,Общеукраинские,1+1 Україна HD,https://mvvv.eu/b/templates/ottch/1plus1-ukraina.png,EPGX,1plus1-ukraina,0
+2plus2,2+2 HD,Общеукраинские,2+2 HD,https://mvvv.eu/b/templates/ottch/2plus2.png,EPGX,2plus2,0
+stb-ua,СТБ HD,Общеукраинские,СТБ HD,https://mvvv.eu/b/templates/ottch/stb.png,EPGX,stb-ua,0
+ictv-ua,ICTV HD,Общеукраинские,ICTV HD,https://mvvv.eu/b/templates/ottch/ictv.png,EPGX,ictv-ua,0
+novy-kanal-ua,Новий канал HD,Общеукраинские,Новий канал HD,https://mvvv.eu/b/templates/ottch/novy.png,EPGX,novy-kanal-ua,0
+tet-ua,ТЕТ HD,Общеукраинские,ТЕТ HD,https://mvvv.eu/b/templates/ottch/tet.png,EPGX,tet-ua,0
+ntn-ua,НТН HD,Общеукраинские,НТН HD,https://mvvv.eu/b/templates/ottch/ntn.png,EPGX,ntn-ua,0
+k1-ua,К1 HD,Общеукраинские,К1 HD,https://mvvv.eu/b/templates/ottch/k1-ua.png,EPGX,k1-ua,0
+k2-ua,К2 HD,Общеукраинские,К2 HD,https://mvvv.eu/b/templates/ottch/k2-ua.png,EPGX,k2-ua,0
+kvartal-tv,Квартал ТВ,Общеукраинские,Квартал ТВ,https://mvvv.eu/b/templates/ottch/kvartal-tv.png,EPGX,kvartal-tv,0
+enter-film,Enter-фільм HD,Общеукраинские,Enter-фільм HD,https://mvvv.eu/b/templates/ottch/enter-film.png,EPGX,enter-film,0
+mega-ua,Мега HD,Общеукраинские,Мега HD,https://mvvv.eu/b/templates/ottch/mega-ua.png,EPGX,mega-ua,0
+sonce-ua,Сонце,Общеукраинские,Сонце,https://mvvv.eu/b/templates/ottch/sonce-ua.png,EPGX,sonce-ua,0
+bigudi,Бігуді,Общеукраинские,Бігуді,https://mvvv.eu/b/templates/ottch/bigudi.png,EPGX,bigudi,0
+5kanal-ua,5 канал,Общеукраинские,5 канал,https://mvvv.eu/b/templates/ottch/5ua.png,EPGX,5kanal-ua,0
+bolt,Bolt HD,Общеукраинские,Bolt HD,https://mvvv.eu/b/templates/ottch/bolt.png,EPGX,bolt,0
+zoom-ua,Zoom HD,Общеукраинские,Zoom HD,https://mvvv.eu/b/templates/ottch/zoom-ua.png,EPGX,zoom-ua,0
+ua-pershy,Суспільне Новини HD,Общеукраинские,Суспільне Новини HD,https://mvvv.eu/b/templates/ottch/ua-pershy.png,EPGX,ua-pershy,0
+priamyj,Прямий HD,Общеукраинские,Прямий HD,https://mvvv.eu/b/templates/ottch/priamyj.png,EPGX,priamyj,0
+kultura-ua,Суспільне Культура,Общеукраинские,Суспільне Культура,https://mvvv.eu/b/templates/ottch/kultura-ua.png,EPGX,kultura-ua,0
+freedom,FreeДОМ,Общеукраинские,FreeДОМ,https://mvvv.eu/b/templates/ottch/freedom.png,EPGX,ua-tv,0
+epoque,Epoque,Общеукраинские,Epoque,https://mvvv.eu/b/templates/ottch/epoque.png,EPGX,epoque,0
+unian-tv,Уніан HD,Общеукраинские,Уніан HD,https://mvvv.eu/b/templates/ottch/unian.png,EPGX,unian-tv,0
+filmua-drama,Film.Ua Drama,Общеукраинские,Film.Ua Drama,https://mvvv.eu/b/templates/ottch/filmua-drama.png,EPGX,filmua-drama,0
+24news-ua,24 Канал,Общеукраинские,24 Канал,https://mvvv.eu/b/templates/ottch/24news-ua.png,EPGX,24news-ua,0
+fauna,Фауна,Общеукраинские,Фауна,https://mvvv.eu/b/templates/ottch/fauna.png,EPGX,fauna,0
+nadia,Надія,Общеукраинские,Надія,https://mvvv.eu/b/templates/ottch/nadia.png,EPGX,nadia,0
+ictv-ukraine,ICTV 2 HD,Общеукраинские,ICTV 2 HD,https://mvvv.eu/b/templates/ottch/ictv-ukraine.png,EPGX,ictv-ukraine,0
+tvoje-kino-xit,Твоє кіно. Хіт HD,Общеукраинские,Твоє кіно. Хіт HD,https://mvvv.eu/b/templates/ottch/tvoje-kino-xit.png,EPGX,tvoje-kino-xit,0
+tvoje-kino-action,Твоє кіно. Action HD,Общеукраинские,Твоє кіно. Action HD,https://mvvv.eu/b/templates/ottch/tvoje-kino-action.png,EPGX,tvoje-kino-action,0
+tvoje-kino-relax,Твоє кіно. Relax HD,Общеукраинские,Твоє кіно. Relax HD,https://mvvv.eu/b/templates/ottch/tvoje-kino-relax.png,EPGX,tvoje-kino-relax,0
+nashe-lubimoe-kino-ua,Наше улюблене кіно HD,Общеукраинские,Наше улюблене кіно HD,https://mvvv.eu/b/templates/ottch/nashe-lubimoe-kino-ua.png,EPGX,nashe-lubimoe-kino-ua,0
+otse,ОЦЕ HD,Общеукраинские,ОЦЕ HD,https://mvvv.eu/b/templates/ottch/otse.png,EPGX,otse,0
+televsesvit,Телевсесвіт HD,Общеукраинские,Телевсесвіт HD,https://mvvv.eu/b/templates/ottch/televsesvit.png,EPGX,televsesvit,0
+LV: Super  HD,Супер HD,Общеукраинские,Супер HD,https://mvvv.eu/b/templates/ottch/super-plus.png,EPGX,super,0
+tvij-serial,Твій серіал HD,Общеукраинские,Твій серіал HD,https://mvvv.eu/b/templates/ottch/tvij-serial.png,EPGX,tvij-serial,0
+ua-kyiv,Суспільне Київ HD,Общеукраинские,Суспільне Київ HD,https://mvvv.eu/b/templates/ottch/ua-kyiv.png,EPGX,ua-kyiv,0
+espreso-tv,Еспресо TV HD,Общеукраинские,Еспресо TV HD,https://mvvv.eu/b/templates/ottch/espreso.png,EPGX,espreso-tv,0
+ternopil1,Тернопіль 1 HD,Общеукраинские,Тернопіль 1 HD,https://mvvv.eu/b/templates/ottch/ternopil1.png,EPGX,ternopil1,0
+oboz-tv,OBOZ TV HD,Общеукраинские,OBOZ TV HD,https://mvvv.eu/b/templates/ottch/oboz-tv.png,,,0
+kinosemiya,Киносемья HD,Кино,Киносемья HD,https://mvvv.eu/b/templates/ottch/kinosemia.png,EPGX,kinosemiya,0
+muzhskoe-kino,Мужское кино HD,Кино,Мужское кино HD,https://mvvv.eu/b/templates/ottch/muzhskoe-kino.png,EPGX,muzhskoe-kino,0
+kinosvidanie,Киносвидание HD,Кино,Киносвидание HD,https://mvvv.eu/b/templates/ottch/kinosvidanie.png,EPGX,kinosvidanie,0
+kinoseria,Киносерия HD,Кино,Киносерия HD,https://mvvv.eu/b/templates/ottch/kinoseria.png,EPGX,kinoseria,0
+kinokomedia,Кинокомедия HD,Кино,Кинокомедия HD,https://mvvv.eu/b/templates/ottch/kinokomedia.png,EPGX,kinokomedia,0
+kinoxit,Кинохит HD,Кино,Кинохит HD,https://mvvv.eu/b/templates/ottch/kino_xit.png,EPGX,kinoxit,0
+kinomiks,Киномикс HD,Кино,Киномикс HD,https://mvvv.eu/b/templates/ottch/kinomiks.png,EPGX,kinomiks,0
+rodnoe-kino,Родное кино,Кино,Родное кино,https://mvvv.eu/b/templates/ottch/rodnoe-kino.png,EPGX,rodnoe-kino,0
+nashe-novoe-kino,Наше новое кино HD,Кино,Наше новое кино HD,https://mvvv.eu/b/templates/ottch/nashe-novoe-kino.png,EPGX,nashe-novoe-kino,0
+indiyskoe-kino,Индийское кино,Кино,Индийское кино,https://mvvv.eu/b/templates/ottch/indijskoe-kino.png,EPGX,indiyskoe-kino,0
+mosfilm,Мосфильм. Золотая коллекция HD,Кино,Мосфильм. Золотая коллекция HD,https://mvvv.eu/b/templates/ottch/mosfilm.png,EPGX,mosfilm,0
+flixsnip,FlixSnip HD,Кино,FlixSnip HD,https://mvvv.eu/b/templates/ottch/flixsnip.png,EPGX,flixsnip,0
+tv1000,viju TV1000 HD,Кино,viju TV1000 HD,https://mvvv.eu/b/templates/ottch/tv1000.png,EPGX,tv1000,0
+tv1000-action,viju TV1000 Action HD,Кино,viju TV1000 Action HD,https://mvvv.eu/b/templates/ottch/tv1000-action.png,EPGX,tv1000-action,0
+tv1000-russkoe-kino,viju TV1000 Русское кино HD,Кино,viju TV1000 Русское кино HD,https://mvvv.eu/b/templates/ottch/tv1000-russkoe-kino.png,EPGX,tv1000-russkoe-kino,0
+tv1000-worldkino,Viasat Kino World HD,Кино,Viasat Kino World HD,https://mvvv.eu/b/templates/ottch/tv1000-worldkino.png,EPGX,tv1000-worldkino,0
+sony-tv,.Red HD,Кино,.Red HD,https://mvvv.eu/b/templates/ottch/sony-tv.png,EPGX,sony-tv,0
+sony-scifi,.sci-fi (Sony Sci-Fi) HD,Кино,.sci-fi (Sony Sci-Fi) HD,https://mvvv.eu/b/templates/ottch/sony-scifi.png,EPGX,sony-scifi,0
+sony-turbo,.black (Sony Turbo) HD,Кино,.black (Sony Turbo) HD,https://mvvv.eu/b/templates/ottch/sony-turbo86.png,EPGX,sony-turbo,0
+fox,Fox HD,Кино,Fox HD,https://mvvv.eu/b/templates/ottch/fox.png,EPGX,fox,0
+foxlife,Fox Life HD,Кино,Fox Life HD,https://mvvv.eu/b/templates/ottch/foxlife.png,EPGX,foxlife,0
+cinema,Cinema HD,Кино,Cinema HD,https://mvvv.eu/b/templates/ottch/cosmostv.png,EPGX,cinema,0
+evrokino,Еврокино HD,Кино,Еврокино HD,https://mvvv.eu/b/templates/ottch/eurokino.png,EPGX,evrokino,0
+ntv-serial,НТВ Сериал HD,Кино,НТВ Сериал HD,https://mvvv.eu/b/templates/ottch/ntv-serial.png,EPGX,ntv-serial,0
+ntv-pravo,НТВ Право,Кино,НТВ Право,https://mvvv.eu/b/templates/ottch/ntv-pravo.png,EPGX,ntv-pravo,0
+nst,НСТ,Кино,НСТ,https://mvvv.eu/b/templates/ottch/nst.png,EPGX,nst,0
+shot-tv,Shot TV HD,Кино,Shot TV HD,https://mvvv.eu/b/templates/ottch/shot-tv.png,EPGX,shot-tv,0
+vremia,Время,Кино,Время,https://mvvv.eu/b/templates/ottch/vremia.png,EPGX,vremia,0
+eralash,Ералаш,Кино,Ералаш,https://mvvv.eu/b/templates/ottch/eralash.png,,,0
+domkino,Дом кино,Кино,Дом кино,https://mvvv.eu/b/templates/ottch/dom-kino.png,EPGX,domkino,0
+kino-tv,КиноТВ HD,Кино,КиноТВ HD,https://mvvv.eu/b/templates/ottch/kino-tv.png,EPGX,kino-tv,0
+amedia1,Amedia 1 HD,Кино,Amedia 1 HD,https://mvvv.eu/b/templates/ottch/amedia1.png,EPGX,amedia1,0
+amedia2,Amedia 2 HD,Кино,Amedia 2 HD,https://mvvv.eu/b/templates/ottch/amedia2.png,EPGX,amedia2,0
+amedia-premium,Amedia Premium HD,Кино,Amedia Premium HD,https://mvvv.eu/b/templates/ottch/amedia-premium.png,EPGX,amedia-premium,0
+amedia-hit,Amedia Hit HD,Кино,Amedia Hit HD,https://mvvv.eu/b/templates/ottch/amedia-hit.png,EPGX,amedia-hit,0
+paramount-comedy,Comedy Central,Кино,Comedy Central,https://mvvv.eu/b/templates/ottch/paramount-comedy.png,EPGPW_US,464922,0
+russkaya-komedia,Русская комедия,Кино,Русская комедия,https://mvvv.eu/b/templates/ottch/russkaya-komedia.png,EPGX,russkaya-komedia,0
+russky-bestseller,Русский бестселлер,Кино,Русский бестселлер,https://mvvv.eu/b/templates/ottch/russky-bestseller.png,EPGX,russky-bestseller,0
+russky-roman,Русский роман HD,Кино,Русский роман HD,https://mvvv.eu/b/templates/ottch/russky-roman.png,EPGX,russky-roman,0
+russky-detektiv,Русский детектив,Кино,Русский детектив,https://mvvv.eu/b/templates/ottch/rus-detektiv.png,EPGX,russky-detektiv,0
+tayna,Тайна,Кино,Тайна,https://mvvv.eu/b/templates/ottch/tayna.png,EPGX,tayna,0
+mir-seriala,Мир сериала HD,Кино,Мир сериала HD,https://mvvv.eu/b/templates/ottch/mir-seriala.png,EPGX,mir-seriala,0
+romance,Romance HD,Кино,Romance HD,https://mvvv.eu/b/templates/ottch/romance.png,EPGX,romance,0
+lubimoe-kino,Любимое кино HD,Кино,Любимое кино HD,https://mvvv.eu/b/templates/ottch/lubimoe-kino.png,EPGX,lubimoe-kino,0
+kineko,Кинеко HD,Кино,Кинеко HD,https://mvvv.eu/b/templates/ottch/kineko.png,EPGX,kineko,0
+sapfir,Сапфир HD,Кино,Сапфир HD,https://mvvv.eu/b/templates/ottch/sapfir.png,EPGX,sapfir,0
+patriot,Патриот,Кино,Патриот,https://mvvv.eu/b/templates/ottch/patriot.png,EPGX,patriot,0
+start-world,Start World HD,Кино,Start World HD,https://mvvv.eu/b/templates/ottch/start-world.png,EPGX,start-world,0
+fanhd,FAN,Кино,FAN,https://mvvv.eu/b/templates/ottch/fanhd.png,EPGX,fanhd,0
+ntv-xit,НТВ-Хит HD,Кино,НТВ-Хит HD,https://mvvv.eu/b/templates/ottch/ntv-xit.png,EPGX,ntv-xit,0
+pobeda,Победа HD,Кино,Победа HD,https://mvvv.eu/b/templates/ottch/pobeda.png,EPGX,pobeda,0
+filmbox-ru,FilmBox,Кино,FilmBox,https://mvvv.eu/b/templates/ottch/filmbox-ru.png,EPGX,filmbox-ru,0
+filmbox-arthouse,FilmBox ArtHouse,Кино,FilmBox ArtHouse,https://mvvv.eu/b/templates/ottch/filmbox-arthouse.png,EPGX,filmbox-arthouse,0
+illuzion-plus,Иллюзион + HD,Кино,Иллюзион + HD,https://mvvv.eu/b/templates/ottch/illuzion-plus.png,EPGX,illuzion-plus,0
+russky-illuzion,Русский иллюзион HD,Кино,Русский иллюзион HD,https://mvvv.eu/b/templates/ottch/russky-illuzion.png,EPGX,russky-illuzion,0
+feniks-plus-kino,Феникс+ Кино,Кино,Феникс+ Кино,https://mvvv.eu/b/templates/ottch/feniks-plus-kino.png,EPGX,feniks-plus-kino,0
+docubox-hd,DocuBox,Кино,DocuBox,https://mvvv.eu/b/templates/ottch/docubox-hd.png,EPGX,docubox-hd,0
+kinopokaz-hd,Кинопоказ HD,Кино,Кинопоказ HD,https://mvvv.eu/b/templates/ottch/kinopokaz-hd.png,EPGX,kinopokaz-hd,0
+plan-b,Plan B HD,Кино,Plan B HD,https://mvvv.eu/b/templates/ottch/plan-b.png,EPGX,plan-b,0
+top-ussr,TOP USSR,Кино,TOP USSR,https://mvvv.eu/b/templates/ottch/top-ussr.png,,,0
+tvxxi,TV XXI,Кино,TV XXI,https://mvvv.eu/b/templates/ottch/tvxxi.png,EPGX,tvxxi,0
+retro-tv,Ретро,Кино,Ретро,https://mvvv.eu/b/templates/ottch/retro-tv.png,EPGX,retro-tv,0
+zee-tv,Индия ТВ HD,Кино,Индия ТВ HD,https://mvvv.eu/b/templates/ottch/zee-tv.png,EPGX,zee-tv,0
+360-int,360° International,Кино,360° International,https://mvvv.eu/b/templates/ottch/360-int.png,EPGX,360-int,0
+sovkino,Советское кино,Кино,Советское кино,https://mvvv.eu/b/templates/ottch/sovkino.png,EPGX,sovkino,0
+kinosat,Киноман (Киносат),Кино,Киноман (Киносат),https://mvvv.eu/b/templates/ottch/kinosat.png,EPGX,kinosat,0
+kinopremiera-hd,Кинопремьера HD,Кино,Кинопремьера HD,https://mvvv.eu/b/templates/ottch/kinopremiera.png,EPGX,kinopremiera-hd,0
+premialnoe-hd,Премиальное HD,Кино,Премиальное HD,https://mvvv.eu/b/templates/ottch/premialnoe-hd.png,EPGX,premialnoe-hd,0
+viju-tv1000-novella,viju TV1000 Новелла HD,Кино,viju TV1000 Новелла HD,https://mvvv.eu/b/templates/ottch/viju-tv1000-novella.png,EPGX,viju-tv1000-novella,0
+tv1000-cee,Viasat Kino HD,Кино,Viasat Kino HD,https://mvvv.eu/b/templates/ottch/tv1000-cee.png,EPGX,tv1000-cee,0
+tv1000-action-cee,Viasat Kino Action HD,Кино,Viasat Kino Action HD,https://mvvv.eu/b/templates/ottch/tv1000-action-cee.png,EPGX,tv1000-action-cee,0
+juq-world-c,juQ World HD,Кино,juQ World HD,https://mvvv.eu/b/templates/ottch/juq-world-c.png,EPGX,juq-world-c,0
+juq-uzhasy-c,juQ Ужасы HD,Кино,juQ Ужасы HD,https://mvvv.eu/b/templates/ottch/juq-uzhasy-c.png,EPGX,juq-uzhasy-c,0
+juq-comedy-c,juQ Comedy HD,Кино,juQ Comedy HD,https://mvvv.eu/b/templates/ottch/juq-comedy-c.png,EPGX,juq-comedy-c,0
+vip-comedy,viju+ Comedy HD,Кино,viju+ Comedy HD,https://mvvv.eu/b/templates/ottch/vip-comedy.png,EPGX,vip-comedy,0
+vip-megahit,viju+ Megahit HD,Кино,viju+ Megahit HD,https://mvvv.eu/b/templates/ottch/vip-megahit.png,EPGX,vip-megahit,0
+vip-premiere,viju+ Premiere HD,Кино,viju+ Premiere HD,https://mvvv.eu/b/templates/ottch/vip-premiere.png,EPGX,vip-premiere,0
+vip-serial,viju+ Serial HD,Кино,viju+ Serial HD,https://mvvv.eu/b/templates/ottch/vip-serial.png,EPGX,vip-serial,0
+shokiruyushchee-hd,Шокирующее HD,Кино,Шокирующее HD,https://mvvv.eu/b/templates/ottch/shokiruyushchee.png,EPGX,shokiruyushchee-hd,0
+kinouzhas,Киноужас HD,Кино,Киноужас HD,https://mvvv.eu/b/templates/ottch/kinouzhas.png,EPGX,kinouzhas,0
+strashnoe-hd,Страшное HD,Кино,Страшное HD,https://mvvv.eu/b/templates/ottch/strashnoe-hd.png,EPGX,strashnoe-hd,0
+scream,Scream HD,Кино,Scream HD,https://mvvv.eu/b/templates/ottch/scream.png,EPGX,scream,0
+trashtv,Trash HD,Кино,Trash HD,https://mvvv.eu/b/templates/ottch/trashtv.png,EPGX,trashtv,0
+ostrosiuzhetnoe-hd,Остросюжетное HD,Кино,Остросюжетное HD,https://mvvv.eu/b/templates/ottch/ostrosiuzhetnoe-hd.png,EPGX,ostrosiuzhetnoe-hd,0
+crime-today-c,Crime Today HD,Кино,Crime Today HD,https://mvvv.eu/b/templates/ottch/crime-today-c.png,EPGX,crime-today-c,0
+crime-golden-c,Crime Golden HD,Кино,Crime Golden HD,https://mvvv.eu/b/templates/ottch/crime-golden-c.png,EPGX,crime-golden-c,0
+nash-kinopokaz-hd,Наш Кинопоказ HD,Кино,Наш Кинопоказ HD,https://mvvv.eu/b/templates/ottch/nash-kinopokaz-hd.png,EPGX,nash-kinopokaz-hd,0
+blokbaster-hd,Блокбастер HD,Кино,Блокбастер HD,https://mvvv.eu/b/templates/ottch/blokbaster-hd.png,EPGX,blokbaster-hd,0
+khit-hd,Хит HD,Кино,Хит HD,https://mvvv.eu/b/templates/ottch/khit-hd.png,EPGX,khit-hd,0
+nashe-muzhskoe-hd,Наше Мужское HD,Кино,Наше Мужское HD,https://mvvv.eu/b/templates/ottch/nashe-muzhskoe.png,EPGX,nashe-muzhskoe-hd,0
+dushevnoe-hd,Душевное кино HD,Кино,Душевное кино HD,https://mvvv.eu/b/templates/ottch/nash-kinoroman.png,EPGX,dushevnoe-hd,0
+pro-lyubov,Про Любовь HD,Кино,Про Любовь HD,https://mvvv.eu/b/templates/ottch/pro-lyubov.png,EPGX,pro-lyubov,0
+comedy-stage-c,Comedy Stage HD,Кино,Comedy Stage HD,https://mvvv.eu/b/templates/ottch/comedy-stage-c.png,EPGX,comedy-stage-c,0
+ladies-story-hd-c,Ladies Story HD,Кино,Ladies Story HD,https://mvvv.eu/b/templates/ottch/ladies-story-hd-c.png,EPGX,ladies-story-hd-c,0
+kamedi,Камеди HD,Кино,Камеди HD,https://mvvv.eu/b/templates/ottch/kamedi.png,EPGX,kamedi,0
+komedijnoe-hd,Комедийное HD,Кино,Комедийное HD,https://mvvv.eu/b/templates/ottch/komedijnoe-hd.png,EPGX,komedijnoe-hd,0
+nashehd,Наше HD,Кино,Наше HD,https://mvvv.eu/b/templates/ottch/nashehd.png,EPGX,nashehd,0
+kinojam1,Киноджем 1 HD,Кино,Киноджем 1 HD,https://mvvv.eu/b/templates/ottch/kinojam1.png,EPGX,kinojam1,0
+kinojam2,Киноджем 2 HD,Кино,Киноджем 2 HD,https://mvvv.eu/b/templates/ottch/kinojam2.png,EPGX,kinojam2,0
+detectivejam,DetectiveJam HD,Кино,DetectiveJam HD,https://mvvv.eu/b/templates/ottch/detectivejam.png,EPGX,detectivejam,0
+star-cinema,Star Cinema HD,Кино,Star Cinema HD,https://mvvv.eu/b/templates/ottch/star-cinema.png,EPGX,star-cinema,0
+star-family,Star Family HD,Кино,Star Family HD,https://mvvv.eu/b/templates/ottch/star-family.png,EPGX,star-family,0
+kinosezon,КиноСезон HD,Кино,КиноСезон HD,https://mvvv.eu/b/templates/ottch/kinosezon.png,EPGX,kinosezon,0
+novellatv,Novella TV HD,Кино,Novella TV HD,https://mvvv.eu/b/templates/ottch/novellatv.png,EPGX,novellatv,0
+kion-xit,KION Хит HD,Кино,KION Хит HD,https://mvvv.eu/b/templates/ottch/kion-xit.png,EPGX,kion-xit,0
+romantichnoe,Романтичное HD,Кино,Романтичное HD,https://mvvv.eu/b/templates/ottch/romantichnoe.png,EPGX,romantichnoe,0
+sov-kinklass,Советская киноклассика HD,Кино,Советская киноклассика HD,https://mvvv.eu/b/templates/ottch/sov-kinklass.png,EPGX,sov-kinklass,0
+gosfilmofond-mv,Госфильмофонд. Машина времени HD,Кино,Госфильмофонд. Машина времени HD,https://mvvv.eu/b/templates/ottch/gosfilmofond-mv.png,EPGX,gosfilmofond-mv,0
+hollywood-hd,Hollywood HD,Кино,Hollywood HD,https://mvvv.eu/b/templates/ottch/hollywood-hd.png,EPGX,hollywood-hd,0
+vhs-ka,VHS-ка HD,Кино,VHS-ка HD,https://mvvv.eu/b/templates/ottch/vhs-ka.png,EPGX,vhs-ka,0
+4k-ruskino,VHS-ка Русское кино HD,Кино,VHS-ка Русское кино HD,https://mvvv.eu/b/templates/ottch/4k-ruskino.png,EPGX,4k-ruskino,0
+vhska-serial,VHS-сериал HD,Кино,VHS-сериал HD,https://mvvv.eu/b/templates/ottch/vhska-serial.png,EPGX,vhska-serial,0
+4ever-cinema-ua-hd,4ever Cinema HD,Кино,4ever Cinema HD,https://mvvv.eu/b/templates/ottch/4ever-cinema.png,EPGX,4ever-cinema,0
+4ever-theater-hd,4ever Theater HD,Кино,4ever Theater HD,https://mvvv.eu/b/templates/ottch/4ever-theater-hd.png,EPGX,4ever-theater,0
+4ever-drama-hd,4ever Drama HD,Кино,4ever Drama HD,https://mvvv.eu/b/templates/ottch/4ever-drama-hd.png,EPGX,4ever-drama,0
+kinokult,КиноКульт HD,Кино,КиноКульт HD,https://mvvv.eu/b/templates/ottch/kinokult.png,EPGX,kinokult,0
+kino-bez-granic,Кино без границ HD,Кино,Кино без границ HD,https://mvvv.eu/b/templates/ottch/kino-bez-granic.png,,,0
+epik-drama,Epic Drama HD,Кино,Epic Drama HD,https://mvvv.eu/b/templates/ottch/epik-drama.png,EPGX,epik-drama,0
+lavstori,Лавстори HD,Кино,Лавстори HD,https://mvvv.eu/b/templates/ottch/lavstori.png,EPGX,lavstori,0
+domkino-premium,Дом кино Премиум HD,Кино,Дом кино Премиум HD,https://mvvv.eu/b/templates/ottch/dom-kino-premium.png,EPGX,domkino-premium,0
+suspense,Suspense HD,Кино,Suspense HD,https://mvvv.eu/b/templates/ottch/suspense.png,EPGX,suspense,0
+start-air,Start Air HD,Кино,Start Air HD,https://mvvv.eu/b/templates/ottch/start-air.png,EPGX,start-air,0
+bollywood-hd,Bollywood HD,Кино,Bollywood HD,https://mvvv.eu/b/templates/ottch/bollywood-hd.png,EPGX,bollywood-hd,0
+nashe-lubimoe,Наше любимое HD,Кино,Наше любимое HD,https://mvvv.eu/b/templates/ottch/nashe-lubimoe.png,EPGX,nashe-lubimoe,0
+kinoliving,KinoLiving HD,Кино,KinoLiving HD,https://mvvv.eu/b/templates/ottch/kinoliving.png,EPGX,kinoliving,0
+legenda,Легенда HD,Кино,Легенда HD,https://mvvv.eu/b/templates/ottch/legenda.png,EPGX,legenda,0
+dorama,Дорама HD,Кино,Дорама HD,https://mvvv.eu/b/templates/ottch/dorama.png,EPGX,dorama,0
+denpobedy,День Победы HD,Кино,День Победы HD,https://mvvv.eu/b/templates/ottch/denpobedy.png,EPGX,denpobedy,0
+tv21m,ТВ-21М HD,Кино,ТВ-21М HD,https://mvvv.eu/b/templates/ottch/tv21m.png,EPGX,tv21m,0
+detskoe-kino,Детское кино HD,Кино,Детское кино HD,https://mvvv.eu/b/templates/ottch/detskoe-kino.png,EPGX,detskoe-kino,0
+klassika-kino,Классика кино HD,Кино,Классика кино HD,https://mvvv.eu/b/templates/ottch/klassika-kino.png,EPGX,klassika-kino,0
+kinomenu,КиноМеню HD,Кино,КиноМеню HD,https://mvvv.eu/b/templates/ottch/kinomenu.png,,,0
+nashe-nasledie,Наше наследие HD,Кино,Наше наследие HD,https://mvvv.eu/b/templates/ottch/nashe-nasledie.png,EPGX,nashe-nasledie,0
+top-cinema,TOP Cinema HD,Кино,TOP Cinema HD,https://mvvv.eu/b/templates/ottch/top-cinema.jpg,,,0
+bcu-media,BCU Media HD,Кинозалы,BCU Media HD,https://mvvv.eu/b/templates/ottch/bcu-media.png,EPGX,bcu-media,0
+yosso-grand,YOSSO Grand HD,Кинозалы,YOSSO Grand HD,https://mvvv.eu/b/templates/ottch/yosso-grand.png,EPGX,yosso-grand,0
+bcu-cinema,BCU Cinema HD,Кинозалы,BCU Cinema HD,https://mvvv.eu/b/templates/ottch/bcu-cinema-hd.png,EPGX,bcu-cinema,0
+fresh-cinema,Fresh Cinema HD,Кинозалы,Fresh Cinema HD,https://mvvv.eu/b/templates/ottch/fresh-cinema.png,EPGX,fresh-cinema,0
+cineman,CineMan HD,Кинозалы,CineMan HD,https://mvvv.eu/b/templates/ottch/cineman.png,EPGX,cineman,0
+bcu-premiere,BCU Premiere HD,Кинозалы,BCU Premiere HD,https://mvvv.eu/b/templates/ottch/bcu-premiere.png,EPGX,bcu-premiere,0
+bcu-kinorating,BCU Kinorating HD,Кинозалы,BCU Kinorating HD,https://mvvv.eu/b/templates/ottch/bcu-kinorating-hd.png,EPGX,bcu-kinorating,0
+yosso-best60fps,YOSSO Best 60fps HD,Кинозалы,YOSSO Best 60fps HD,https://mvvv.eu/b/templates/ottch/yosso-best60fps.png,EPGX,yosso-best60fps,0
+fresh-rating,Fresh Rating HD,Кинозалы,Fresh Rating HD,https://mvvv.eu/b/templates/ottch/fresh-rating.png,EPGX,fresh-rating,0
+fresh-premiere,Fresh Premiere HD,Кинозалы,Fresh Premiere HD,https://mvvv.eu/b/templates/ottch/fresh-premiere.png,EPGX,fresh-premiere,0
+yosso-best,YOSSO Best HD,Кинозалы,YOSSO Best HD,https://mvvv.eu/b/templates/ottch/yosso-best.png,EPGX,yosso-best,0
+bcu-action,BCU Action HD,Кинозалы,BCU Action HD,https://mvvv.eu/b/templates/ottch/bcu-action.png,EPGX,bcu-action,0
+cineman-action,CineMan Actions HD,Кинозалы,CineMan Actions HD,https://mvvv.eu/b/templates/ottch/cineman-action.png,EPGX,cineman-action,0
+c-inquest,YOSSO C-Inquest HD,Кинозалы,YOSSO C-Inquest HD,https://mvvv.eu/b/templates/ottch/c-inquest.png,EPGX,c-inquest,0
+yosso-adrenalin,YOSSO Adrenaline HD,Кинозалы,YOSSO Adrenaline HD,https://mvvv.eu/b/templates/ottch/yosso-adrenalin.png,EPGX,yosso-adrenalin,0
+yosso-netflix,YOSSO Netflix HD,Кинозалы,YOSSO Netflix HD,https://mvvv.eu/b/templates/ottch/yosso-netflix.png,EPGX,yosso-netflix,0
+bcu-stars,BCU Stars HD,Кинозалы,BCU Stars HD,https://mvvv.eu/b/templates/ottch/bcu-stars.png,EPGX,bcu-stars,0
+bcu-criminal,BCU Criminal HD,Кинозалы,BCU Criminal HD,https://mvvv.eu/b/templates/ottch/bcu-criminal.png,EPGX,bcu-criminal,0
+bcu-catastrophe,BCU Catastrophe HD,Кинозалы,BCU Catastrophe HD,https://mvvv.eu/b/templates/ottch/bcu-catastrophe.png,EPGX,bcu-catastrophe,0
+yosso-tragic,YOSSO Трагичное HD,Кинозалы,YOSSO Трагичное HD,https://mvvv.eu/b/templates/ottch/yosso-tragic.png,EPGX,yosso-tragic,0
+cineman-katastrofy,CineMan Катастрофы,Кинозалы,CineMan Катастрофы,https://mvvv.eu/b/templates/ottch/cineman-katastrofy.png,EPGX,cineman-katastrofy,0
+bcu-survival,BCU Survival HD,Кинозалы,BCU Survival HD,https://mvvv.eu/b/templates/ottch/bcu-survival.png,EPGX,bcu-survival,0
+fresh-adventure,Fresh Adventure HD,Кинозалы,Fresh Adventure HD,https://mvvv.eu/b/templates/ottch/fresh-adventure.png,EPGX,fresh-adventure,0
+yosso-adventure,YOSSO Adventure HD,Кинозалы,YOSSO Adventure HD,https://mvvv.eu/b/templates/ottch/yosso-adventure.png,EPGX,yosso-adventure,0
+yosso-cowboy,YOSSO Ковбойское HD,Кинозалы,YOSSO Ковбойское HD,https://mvvv.eu/b/templates/ottch/yosso-cowboy.png,EPGX,yosso-cowboy,0
+bcu-comedy,BCU Comedy HD,Кинозалы,BCU Comedy HD,https://mvvv.eu/b/templates/ottch/bcu-comedy-hd.png,EPGX,bcu-comedy,0
+cineman-comedy,CineMan Comedy HD,Кинозалы,CineMan Comedy HD,https://mvvv.eu/b/templates/ottch/cineman-comedy.png,EPGX,cineman-comedy,0
+fresh-comedy,Fresh Comedy HD,Кинозалы,Fresh Comedy HD,https://mvvv.eu/b/templates/ottch/fresh-comedy.png,EPGX,fresh-comedy,0
+yosso-zabavno,YOSSO Забавное HD,Кинозалы,YOSSO Забавное HD,https://mvvv.eu/b/templates/ottch/yosso-zabavno.png,EPGX,yosso-zabavno,0
+c-comedy,YOSSO C-Comedy HD,Кинозалы,YOSSO C-Comedy HD,https://mvvv.eu/b/templates/ottch/c-comedy.png,EPGX,c-comedy,0
+bcu-kids-plus,BCU Kids Plus HD,Кинозалы,BCU Kids Plus HD,https://mvvv.eu/b/templates/ottch/bcu-kids-plus.png,EPGX,bcu-kids-plus,0
+bcu-cinemaplus,BCU Cinema Plus HD,Кинозалы,BCU Cinema Plus HD,https://mvvv.eu/b/templates/ottch/bcu-cinemaplus.png,EPGX,bcu-cinemaplus,0
+fresh-family,Fresh Family HD,Кинозалы,Fresh Family HD,https://mvvv.eu/b/templates/ottch/fresh-family.png,EPGX,fresh-family,0
+bcu-filmystic,BCU FilMystic HD,Кинозалы,BCU FilMystic HD,https://mvvv.eu/b/templates/ottch/bcu-filmystic-hd.png,EPGX,bcu-filmystic,0
+fresh-horror,Fresh Horror HD,Кинозалы,Fresh Horror HD,https://mvvv.eu/b/templates/ottch/fresh-horror.png,EPGX,fresh-horror,0
+cineman-uzhasy,CineMan Ужасы HD,Кинозалы,CineMan Ужасы HD,https://mvvv.eu/b/templates/ottch/cineman-uzhasy.png,EPGX,cineman-uzhasy,0
+fresh-thriller,Fresh Thriller HD,Кинозалы,Fresh Thriller HD,https://mvvv.eu/b/templates/ottch/fresh-thriller.png,EPGX,fresh-thriller,0
+yosso-thriller,YOSSO Thriller HD,Кинозалы,YOSSO Thriller HD,https://mvvv.eu/b/templates/ottch/yosso-thriller.png,EPGX,yosso-thriller,0
+cineman-thriller,CineMan Thriller HD,Кинозалы,CineMan Thriller HD,https://mvvv.eu/b/templates/ottch/cineman-thriller.png,EPGX,cineman-thriller,0
+bcu-fantastic,BCU Fantastic HD,Кинозалы,BCU Fantastic HD,https://mvvv.eu/b/templates/ottch/bcu-fantastic-hd.png,EPGX,bcu-fantastic,0
+fresh-fantastic,Fresh Fantastic HD,Кинозалы,Fresh Fantastic HD,https://mvvv.eu/b/templates/ottch/fresh-fantastic.png,EPGX,fresh-fantastic,0
+yosso-oblivion,YOSSO Oblivion HD,Кинозалы,YOSSO Oblivion HD,https://mvvv.eu/b/templates/ottch/yosso-oblivion.png,EPGX,yosso-oblivion,0
+bcu-cosmo,BCU Cosmo HD,Кинозалы,BCU Cosmo HD,https://mvvv.eu/b/templates/ottch/bcu-cosmo.png,,,0
+bcu-reality,BCU Reality HD,Кинозалы,BCU Reality HD,https://mvvv.eu/b/templates/ottch/bcu-reality.png,EPGX,bcu-reality,0
+bcu-history,BCU History HD,Кинозалы,BCU History HD,https://mvvv.eu/b/templates/ottch/bcu-history.png,EPGX,bcu-history,0
+c-history,YOSSO C-History HD,Кинозалы,YOSSO C-History HD,https://mvvv.eu/b/templates/ottch/c-history.png,EPGX,c-history,0
+bcu-romantic,BCU Romantic HD,Кинозалы,BCU Romantic HD,https://mvvv.eu/b/templates/ottch/bcu-romantic.png,EPGX,bcu-romantic,0
+fresh-romatic,Fresh Romantic HD,Кинозалы,Fresh Romantic HD,https://mvvv.eu/b/templates/ottch/fresh-romatic.png,EPGX,fresh-romatic,0
+cineman-melodrama,CineMan Melodrama HD,Кинозалы,CineMan Melodrama HD,https://mvvv.eu/b/templates/ottch/cineman-melodrama.png,EPGX,cineman-melodrama,0
+yosso-melodrama,YOSSO TV Мелодрама HD,Кинозалы,YOSSO TV Мелодрама HD,https://mvvv.eu/b/templates/ottch/yosso-melodrama.png,EPGX,yosso-melodrama,0
+bcu-russian,BCU Russian HD,Кинозалы,BCU Russian HD,https://mvvv.eu/b/templates/ottch/bcu-russian.png,EPGX,bcu-russian,0
+fresh-russian,Fresh Russian HD,Кинозалы,Fresh Russian HD,https://mvvv.eu/b/templates/ottch/fresh-russian.png,EPGX,fresh-russian,0
+fresh-soviet,Fresh Soviet HD,Кинозалы,Fresh Soviet HD,https://mvvv.eu/b/templates/ottch/fresh-soviet.png,EPGX,fresh-soviet,0
+yosso-rusfilm,YOSSO Русские фильмы HD,Кинозалы,YOSSO Русские фильмы HD,https://mvvv.eu/b/templates/ottch/yosso-rusfilm.png,EPGX,yosso-rusfilm,0
+yosso-newkino,YOSSO New Кино HD,Кинозалы,YOSSO New Кино HD,https://mvvv.eu/b/templates/ottch/yosso-newkino.png,EPGX,yosso-newkino,0
+bcu-sssr,BCU Кинозал СССР HD,Кинозалы,BCU Кинозал СССР HD,https://mvvv.eu/b/templates/ottch/bcu-sssr-hd.png,EPGX,bcu-sssr,0
+yosso-sovfilm,YOSSO Советские фильмы HD,Кинозалы,YOSSO Советские фильмы HD,https://mvvv.eu/b/templates/ottch/yosso-sovfilm.png,EPGX,yosso-sovfilm,0
+cineman-rukino,CineMan RUkino HD,Кинозалы,CineMan RUkino HD,https://mvvv.eu/b/templates/ottch/cineman-rukino.png,EPGX,cineman-rukino,0
+bcu-ruserial,BCU RUSerial HD,Кинозалы,BCU RUSerial HD,https://mvvv.eu/b/templates/ottch/bcu-ruserial.png,EPGX,bcu-ruserial,0
+fresh-series,Fresh Series HD,Кинозалы,Fresh Series HD,https://mvvv.eu/b/templates/ottch/fresh-series.png,EPGX,fresh-series,0
+bcu-vhs,BCU VHS HD,Кинозалы,BCU VHS HD,https://mvvv.eu/b/templates/ottch/bcu-vhs-hd.png,EPGX,bcu-vhs,0
+fresh-vhs,Fresh VHS HD,Кинозалы,Fresh VHS HD,https://mvvv.eu/b/templates/ottch/fresh-vhs.png,EPGX,fresh-vhs,0
+yosso-vhs,YOSSO VHS HD,Кинозалы,YOSSO VHS HD,https://mvvv.eu/b/templates/ottch/yosso-vhs.png,EPGX,yosso-vhs,0
+bcu-trumotion,BCU TruMotion HD,Кинозалы,BCU TruMotion HD,https://mvvv.eu/b/templates/ottch/bcu-trumotion.png,EPGX,bcu-trumotion,0
+bcu-marvel,BCU Marvel HD,Кинозалы,BCU Marvel HD,https://mvvv.eu/b/templates/ottch/bcu-marvel-hd.png,EPGX,bcu-marvel,0
+c-marvel,YOSSO C-Marvel HD,Кинозалы,YOSSO C-Marvel HD,https://mvvv.eu/b/templates/ottch/c-marvel.png,EPGX,c-marvel,0
+bcu-svaty,BCU Сваты HD,Кинозалы,BCU Сваты HD,https://mvvv.eu/b/templates/ottch/bcu-svaty.png,EPGX,bcu-svaty,0
+bcu-kinozal-prem-1,BCU Кинозал Premiere 1 HD,Кинозалы,BCU Кинозал Premiere 1 HD,https://mvvv.eu/b/templates/ottch/bcu-kinozal-prem-1.png,EPGX,bcu-kinozal-prem-1,0
+bcu-kinozal-prem-2,BCU Кинозал Premiere 2 HD,Кинозалы,BCU Кинозал Premiere 2 HD,https://mvvv.eu/b/templates/ottch/bcu-kinozal-prem-2.png,EPGX,bcu-kinozal-prem-2,0
+bcu-kinozal-prem-3,BCU Кинозал Premiere 3 HD,Кинозалы,BCU Кинозал Premiere 3 HD,https://mvvv.eu/b/templates/ottch/bcu-kinozal-prem-3.png,EPGX,bcu-kinozal-prem-3,0
+2na2,2х2 HD,Мультипликация,2х2 HD,https://mvvv.eu/b/templates/ottch/2x2.png,EPGX,2na2,0
+mult,Мульт HD,Мультипликация,Мульт HD,https://mvvv.eu/b/templates/ottch/mult.png,EPGX,mult,0
+gulli-girl,Gulli,Мультипликация,Gulli,https://mvvv.eu/b/templates/ottch/gulligirl.png,EPGX,gulli-girl,0
+jimjam,JimJam,Мультипликация,JimJam,https://mvvv.eu/b/templates/ottch/jimjam.png,EPGX,jimjam,0
+tiji,TiJi,Мультипликация,TiJi,https://mvvv.eu/b/templates/ottch/tiji.png,EPGX,tiji,0
+nickelodeon-ru,Nickelodeon HD,Мультипликация,Nickelodeon HD,https://mvvv.eu/b/templates/ottch/nickelodeon-ru.png,EPGX,nickelodeon-ru,0
+nick-jr,Nick Jr,Мультипликация,Nick Jr,https://mvvv.eu/b/templates/ottch/nick-jr.png,EPGX,nick-jr,0
+cartoon-network,Cartoon Network,Мультипликация,Cartoon Network,https://mvvv.eu/b/templates/ottch/cartoon_network.png,EPGX,cartoon-network,0
+boomerang,Cartoonito HD,Мультипликация,Cartoonito HD,https://mvvv.eu/b/templates/ottch/boomerang.png,EPGX,boomerang,0
+cartoon-classics,Cartoon Classics,Мультипликация,Cartoon Classics,https://mvvv.eu/b/templates/ottch/cartoon-classics.png,EPGX,cartoon-classics,0
+kinomult,Киномульт,Мультипликация,Киномульт,https://mvvv.eu/b/templates/ottch/kinomult.png,EPGX,kinomult,0
+malysh,Малыш,Мультипликация,Малыш,https://mvvv.eu/b/templates/ottch/malysh.png,EPGX,malysh,0
+detsky,Уникум HD,Мультипликация,Уникум HD,https://mvvv.eu/b/templates/ottch/detsky.png,EPGX,detsky,0
+karusel,Карусель HD,Мультипликация,Карусель HD,https://mvvv.eu/b/templates/ottch/karusel.png,EPGX,karusel,0
+baby-time,Baby Time,Мультипликация,Baby Time,https://mvvv.eu/b/templates/ottch/baby-time.png,EPGX,baby-time,0
+v-gostiax-u-skazki,В гостях у сказки HD,Мультипликация,В гостях у сказки HD,https://mvvv.eu/b/templates/ottch/v-gostiax-u-skazki.png,EPGX,v-gostiax-u-skazki,0
+ryzhy,Рыжий,Мультипликация,Рыжий,https://mvvv.eu/b/templates/ottch/ryzhy.png,EPGX,ryzhy,0
+ani,Ani,Мультипликация,Ani,https://mvvv.eu/b/templates/ottch/ani.png,EPGX,ani,0
+detsky-mir,Детский мир HD,Мультипликация,Детский мир HD,https://mvvv.eu/b/templates/ottch/detsky-mir.png,EPGX,detsky-mir,0
+solnce,Солнце,Мультипликация,Солнце,https://mvvv.eu/b/templates/ottch/solnce.png,EPGX,solnce,0
+multimania,Мультимания,Мультипликация,Мультимания,https://mvvv.eu/b/templates/ottch/multimania.png,EPGX,multimania,0
+multimuzyka,Мульт и музыка,Мультипликация,Мульт и музыка,https://mvvv.eu/b/templates/ottch/multimuzyka.png,EPGX,multimuzyka,0
+nicktoons,Nicktoons HD,Мультипликация,Nicktoons HD,https://mvvv.eu/b/templates/ottch/nicktoons.png,EPGX,nicktoons,0
+disney-c,Disney Channel HD,Мультипликация,Disney Channel HD,https://mvvv.eu/b/templates/ottch/disney_channel.png,EPGX,disney-c,0
+vajeu-c,Vajeu HD,Мультипликация,Vajeu HD,https://mvvv.eu/b/templates/ottch/vajeu-c.png,EPGX,vajeu-c,0
+your-play!-c,Your Play! HD,Мультипликация,Your Play! HD,https://mvvv.eu/b/templates/ottch/your-play!-c.png,EPGX,your-play-c,0
+adventure-in-90-c,Adventure in 90s HD,Мультипликация,Adventure in 90s HD,https://mvvv.eu/b/templates/ottch/adventure-in-90-c.png,EPGX,adventure-in-90-c,0
+liova,Лёва HD,Мультипликация,Лёва HD,https://mvvv.eu/b/templates/ottch/liova.png,EPGX,liova,0
+tiptop,Тип Топ HD,Мультипликация,Тип Топ HD,https://mvvv.eu/b/templates/ottch/tip-top-hd.png,EPGX,tiptop,0
+kidstv,Kids TV HD,Мультипликация,Kids TV HD,https://mvvv.eu/b/templates/ottch/kidstv.png,EPGX,kidstv,0
+chizhik,Чижик HD,Мультипликация,Чижик HD,https://mvvv.eu/b/templates/ottch/chizhik.png,EPGX,chizhik,0
+smaylik-tv,Смайлик ТВ HD,Мультипликация,Смайлик ТВ HD,https://mvvv.eu/b/templates/ottch/smaylik-tv.png,EPGX,smaylik-tv,0
+niki-kids,Niki Kids HD,Мультипликация,Niki Kids HD,https://mvvv.eu/b/templates/ottch/niki-kids-hd-ua.png,EPGX,niki-kids,0
+niki-junior,Niki Junior HD,Мультипликация,Niki Junior HD,https://mvvv.eu/b/templates/ottch/niki-junior-hd-ua.png,EPGX,niki-junior,0
+familyjam,FamilyJam HD,Мультипликация,FamilyJam HD,https://mvvv.eu/b/templates/ottch/familyjam.png,EPGX,familyjam,0
+sts-kids-hd,СТС Kids HD,Мультипликация,СТС Kids HD,https://mvvv.eu/b/templates/ottch/sts-kids-hd.png,EPGX,sts-kids-hd,0
+simpsons-channel-c,Simpsons Channel HD,Мультипликация,Simpsons Channel HD,https://mvvv.eu/b/templates/ottch/the-simpsons-channel-c.png,EPGX,simpsons-channel-c,0
+reble-c,Reble! HD,Мультипликация,Reble! HD,https://mvvv.eu/b/templates/ottch/reble-c.png,EPGX,reble-c,0
+nickelodeon-uk-hd,Nickelodeon (Orig) UK HD,Мультипликация,Nickelodeon (Orig) UK HD,https://mvvv.eu/b/templates/ottch/nickelodeon-uk.png,,,0
+nick-jr-uk-hd,Nick Jr (Orig) UK HD,Мультипликация,Nick Jr (Orig) UK HD,https://mvvv.eu/b/templates/ottch/nick-jr-uk.png,,,0
+boomerang-uk-hd,Boomerang (Orig) UK HD,Мультипликация,Boomerang (Orig) UK HD,https://mvvv.eu/b/templates/ottch/boomerang-uk.png,,,0
+bbc-cbeebies,BBC Cbeebies UK HD,Мультипликация,BBC Cbeebies UK HD,https://mvvv.eu/b/templates/ottch/bbc-cbeebies.png,,,0
+animetv,Anime TV HD,Мультипликация,Anime TV HD,https://mvvv.eu/b/templates/ottch/animetv.png,EPGX,animetv,0
+sumiko,Sumiko HD,Мультипликация,Sumiko HD,https://mvvv.eu/b/templates/ottch/sumiko.png,EPGX,sumiko,0
+bcu-multserial,BCU Мультсериал HD,Мультипликация,BCU Мультсериал HD,https://mvvv.eu/b/templates/ottch/bcu-multserial.png,EPGX,bcu-multserial,0
+bcu-kids,BCU Kids HD,Мультипликация,BCU Kids HD,https://mvvv.eu/b/templates/ottch/bcu-kids.png,EPGX,bcu-kids,0
+fresh-kids,Fresh Kids HD,Мультипликация,Fresh Kids HD,https://mvvv.eu/b/templates/ottch/fresh-kids.png,EPGX,fresh-kids,0
+bcu-little,BCU Little HD,Мультипликация,BCU Little HD,https://mvvv.eu/b/templates/ottch/bcu-little.png,EPGX,bcu-little,0
+multilandia,Мультиландия HD,Мультипликация,Мультиландия HD,https://mvvv.eu/b/templates/ottch/multilandia.png,EPGX,multimania,0
+yosso-ndetskoe,YOSSO TV Наше детское HD,Мультипликация,YOSSO TV Наше детское HD,https://mvvv.eu/b/templates/ottch/yosso-ndetskoe.png,EPGX,yosso-ndetskoe,0
+yosso-disney,YOSSO Disney HD,Мультипликация,YOSSO Disney HD,https://mvvv.eu/b/templates/ottch/yosso-disney.png,EPGX,yosso-disney,0
+yosso-kids,YOSSO TV Kids HD,Мультипликация,YOSSO TV Kids HD,https://mvvv.eu/b/templates/ottch/yosso-kids.png,EPGX,yosso-kids,0
+yosso-soyuzmult,YOSSO TV Союзмульт HD,Мультипликация,YOSSO TV Союзмульт HD,https://mvvv.eu/b/templates/ottch/yosso-soyuzmult.png,EPGX,yosso-soyuzmult,0
+c-cartoon,YOSSO TV C-Cartoon HD,Мультипликация,YOSSO TV C-Cartoon HD,https://mvvv.eu/b/templates/ottch/c-cartoon.png,EPGX,c-cartoon,0
+plusplus,ПлюсПлюс HD,Мультипликация,ПлюсПлюс HD,https://mvvv.eu/b/templates/ottch/plusplus.png,EPGX,plusplus,0
+yoyo,ЙО-ЙО HD,Мультипликация,ЙО-ЙО HD,https://mvvv.eu/b/templates/ottch/yoyo.png,EPGX,yoyo,0
+pixel,Пиксель HD,Мультипликация,Пиксель HD,https://mvvv.eu/b/templates/ottch/pixel32.png,EPGX,pixel,0
+kapitan-fantastika,Капитан Фантастика HD,Мультипликация,Капитан Фантастика HD,https://mvvv.eu/b/templates/ottch/kapitan-fantastika.png,EPGX,ginger-hd,0
+multsezon,Мультсезон HD,Мультипликация,Мультсезон HD,https://mvvv.eu/b/templates/ottch/multsezon.png,EPGX,multsezon,0
+sovmultf,Советские мультфильмы HD,Мультипликация,Советские мультфильмы HD,https://mvvv.eu/b/templates/ottch/sovmultf.png,EPGX,sovmultf,0
+discovery-channel,Discovery Channel HD,Развлекательные,Discovery Channel HD,https://mvvv.eu/b/templates/ottch/discovery-channel.png,EPGX,discovery-channel,0
+discovery-science,Discovery Science,Развлекательные,Discovery Science,https://mvvv.eu/b/templates/ottch/discovery-science.png,EPGX,discovery-science,0
+national-geographic,National Geographic HD,Развлекательные,National Geographic HD,https://mvvv.eu/b/templates/ottch/national-geographic-hd.png,EPGX,national-geographic,0
+nat-geo-wild,Nat Geo Wild HD,Развлекательные,Nat Geo Wild HD,https://mvvv.eu/b/templates/ottch/nat-geo-wild.png,EPGX,nat-geo-wild,0
+tlc,TLC HD,Развлекательные,TLC HD,https://mvvv.eu/b/templates/ottch/tlc.png,EPGX,tlc,0
+id-xtra-eu,ID Xtra HD,Развлекательные,ID Xtra HD,https://mvvv.eu/b/templates/ottch/idxtra.png,EPGX,id-xtra-eu,0
+travel-adventure,Travel+Adventure HD,Развлекательные,Travel+Adventure HD,https://mvvv.eu/b/templates/ottch/travel-adventure.png,EPGX,travel-adventure,0
+history,History HD,Развлекательные,History HD,https://mvvv.eu/b/templates/ottch/history.png,EPGX,history,0
+viasat-history,viju+ History HD,Развлекательные,viju+ History HD,https://mvvv.eu/b/templates/ottch/viasat-history.png,EPGX,viasat-history,0
+viasat-explore,viju+ Explore HD,Развлекательные,viju+ Explore HD,https://mvvv.eu/b/templates/ottch/viasat-explore.png,EPGX,viasat-explore,0
+viasat-nature,viju+ Nature HD,Развлекательные,viju+ Nature HD,https://mvvv.eu/b/templates/ottch/viasat-nature.png,EPGX,viasat-nature,0
+travel-channel,Travel Channel HD,Развлекательные,Travel Channel HD,https://mvvv.eu/b/templates/ottch/travel-channel.png,EPGX,travel-channel,0
+animal-planet-eu,Animal Planet HD,Развлекательные,Animal Planet HD,https://mvvv.eu/b/templates/ottch/animal-planet.png,EPGX,animal-planet-eu,0
+zootv,Zoo TV,Развлекательные,Zoo TV,https://mvvv.eu/b/templates/ottch/zootv47.png,EPGX,zootv,0
+zoopark,ZooПарк HD,Развлекательные,ZooПарк HD,https://mvvv.eu/b/templates/ottch/zoopark.png,EPGX,zoopark,0
+rtg-hd,RTG TV HD,Развлекательные,RTG TV HD,https://mvvv.eu/b/templates/ottch/rtg-hd.png,EPGX,rtg-hd,0
+poexali,Поехали! HD,Развлекательные,Поехали! HD,https://mvvv.eu/b/templates/ottch/poexali.png,EPGX,poexali,0
+moya-planeta,Моя Планета,Развлекательные,Моя Планета,https://mvvv.eu/b/templates/ottch/moya-planeta.png,EPGX,moya-planeta,0
+teleputeshestvia,Телепутешествия,Развлекательные,Телепутешествия,https://mvvv.eu/b/templates/ottch/teleputeshestvia.png,EPGX,teleputeshestvia,0
+eda,Еда,Развлекательные,Еда,https://mvvv.eu/b/templates/ottch/eda.png,EPGX,eda,0
+pervy-vegetariansky,Первый вегетарианский HD,Развлекательные,Первый вегетарианский HD,https://mvvv.eu/b/templates/ottch/pervy-vegetariansky.png,EPGX,pervy-vegetariansky,0
+kuxnia-tv,Кухня ТВ HD,Развлекательные,Кухня ТВ HD,https://mvvv.eu/b/templates/ottch/kuhnia.png,EPGX,kuxnia-tv,0
+morskoy,Моя стихия HD,Развлекательные,Моя стихия HD,https://mvvv.eu/b/templates/ottch/morskoy.png,EPGX,morskoy,0
+zhivaya-planeta,Живая планета,Развлекательные,Живая планета,https://mvvv.eu/b/templates/ottch/zhivaya-planeta.png,EPGX,zhivaya-planeta,0
+domashnie-zhivotnye,Домашние животные,Развлекательные,Домашние животные,https://mvvv.eu/b/templates/ottch/domashnie-zhivotnye.png,EPGX,domashnie-zhivotnye,0
+pes-i-ko,Пёс и Ко,Развлекательные,Пёс и Ко,https://mvvv.eu/b/templates/ottch/pes-i-ko.png,EPGX,pes-i-ko,0
+galaxy-tv,Galaxy-TV HD,Развлекательные,Galaxy-TV HD,https://mvvv.eu/b/templates/ottch/galaxy-tv.png,EPGX,galaxy-tv,0
+oxotnik-i-rybolov-hd,Охотник и рыболов HD,Развлекательные,Охотник и рыболов HD,https://mvvv.eu/b/templates/ottch/oxotnik-i-rybolov-hd.png,EPGX,oxotnik-i-rybolov-hd,0
+oxota-i-rybalka,Охота и рыбалка HD,Развлекательные,Охота и рыбалка HD,https://mvvv.eu/b/templates/ottch/oxota-i-rybalka.png,EPGX,oxota-i-rybalka,0
+dialogi-o-rybalke,Диалоги о рыбалке HD,Развлекательные,Диалоги о рыбалке HD,https://mvvv.eu/b/templates/ottch/dialogi-o-rybalke.png,EPGX,dialogi-o-rybalke,0
+muzhskoy,Мужской HD,Развлекательные,Мужской HD,https://mvvv.eu/b/templates/ottch/muzhskoy.png,EPGX,muzhskoy,0
+nasha-tema,Наша тема HD,Развлекательные,Наша тема HD,https://mvvv.eu/b/templates/ottch/nasha-tema.png,EPGX,nasha-tema,0
+dikiy,Дикий,Развлекательные,Дикий,https://mvvv.eu/b/templates/ottch/dikiy.png,EPGX,dikiy,0
+oruzhie,Оружие,Развлекательные,Оружие,https://mvvv.eu/b/templates/ottch/oruzhie.png,EPGX,oruzhie,0
+trofey,Трофей,Развлекательные,Трофей,https://mvvv.eu/b/templates/ottch/trofey.png,EPGX,trofey,0
+fastfunbox-hd,Fast&FunBox,Развлекательные,Fast&FunBox,https://mvvv.eu/b/templates/ottch/fastfunbox-hd.png,EPGX,fastfunbox-hd,0
+zagorodny,Загородный HD,Развлекательные,Загородный HD,https://mvvv.eu/b/templates/ottch/zagorodny.png,EPGX,zagorodny,0
+zagorodnaya-zhizn,Загородная жизнь,Развлекательные,Загородная жизнь,https://mvvv.eu/b/templates/ottch/zagorodnaya-zhizn.png,EPGX,zagorodnaya-zhizn,0
+nauka-20,Наука 2.0 HD,Развлекательные,Наука 2.0 HD,https://mvvv.eu/b/templates/ottch/nauka-20.png,EPGX,nauka-20,0
+nano-hd,Nano TV HD,Развлекательные,Nano TV HD,https://mvvv.eu/b/templates/ottch/nano-hd.png,EPGX,nano-hd,0
+nauka,Наука UA,Развлекательные,Наука UA,https://mvvv.eu/b/templates/ottch/nauka.png,EPGX,nauka,0
+365-dnej,365 дней ТВ,Развлекательные,365 дней ТВ,https://mvvv.eu/b/templates/ottch/365-dnej.png,EPGX,365-dnej,0
+kto-est-kto,Кто есть кто,Развлекательные,Кто есть кто,https://mvvv.eu/b/templates/ottch/kto-est-kto.png,EPGX,kto-est-kto,0
+sovsek,Совершенно секретно,Развлекательные,Совершенно секретно,https://mvvv.eu/b/templates/ottch/sovsek.png,EPGX,sovsek,0
+tochka-tv,Точка,Развлекательные,Точка,https://mvvv.eu/b/templates/ottch/tochka-tv.png,EPGX,tochka-tv,0
+avto24,Авто24 HD,Развлекательные,Авто24 HD,https://mvvv.eu/b/templates/ottch/avto24.png,EPGX,avto24,0
+1auto,Первый автомобильный HD,Развлекательные,Первый автомобильный HD,https://mvvv.eu/b/templates/ottch/1auto.png,EPGX,1auto,0
+avto-plus,Авто Плюс HD,Развлекательные,Авто Плюс HD,https://mvvv.eu/b/templates/ottch/avto-plus.png,EPGX,avto-plus,0
+drive,Драйв HD,Развлекательные,Драйв HD,https://mvvv.eu/b/templates/ottch/drive.png,EPGX,drive,0
+texno-24,24 Техно,Развлекательные,24 Техно,https://mvvv.eu/b/templates/ottch/texno-24.png,EPGX,texno-24,0
+tochka-otryva,Точка отрыва HD,Развлекательные,Точка отрыва HD,https://mvvv.eu/b/templates/ottch/tochka-otryva.png,EPGX,tochka-otryva,0
+istoria,История,Развлекательные,История,https://mvvv.eu/b/templates/ottch/istoria.png,EPGX,istoria,0
+krasnaya-linia,Красная линия,Развлекательные,Красная линия,https://mvvv.eu/b/templates/ottch/krasnaya-linia.png,EPGX,krasnaya-linia,0
+teatr,Театр HD,Развлекательные,Театр HD,https://mvvv.eu/b/templates/ottch/teatr.png,EPGX,teatr,0
+otkryty-mir,Открытый мир,Развлекательные,Открытый мир,https://mvvv.eu/b/templates/ottch/otkryty-mir.png,EPGX,otkryty-mir,0
+voprosy-i-otvety,Вопросы и ответы,Развлекательные,Вопросы и ответы,https://mvvv.eu/b/templates/ottch/voprosy-i-otvety.png,EPGX,voprosy-i-otvety,0
+da-vinci-eu,Da Vinci Learning HD,Развлекательные,Da Vinci Learning HD,https://mvvv.eu/b/templates/ottch/da-vinci.png,EPGX,da-vinci-eu,0
+sarafan,Сарафан,Развлекательные,Сарафан,https://mvvv.eu/b/templates/ottch/sarafan.png,EPGX,sarafan,0
+vot-tv,ВОТ ТВ,Развлекательные,ВОТ ТВ,https://mvvv.eu/b/templates/ottch/vot-tv.png,EPGX,vot-tv,0
+ntv-style,НТВ Стиль HD,Развлекательные,НТВ Стиль HD,https://mvvv.eu/b/templates/ottch/ntv-style.png,EPGX,ntv-style,0
+mama,Мама,Развлекательные,Мама,https://mvvv.eu/b/templates/ottch/mama.png,EPGX,mama,0
+zhivi,Живи!,Развлекательные,Живи!,https://mvvv.eu/b/templates/ottch/zhivi.png,EPGX,zhivi,0
+telekafe,Телекафе,Развлекательные,Телекафе,https://mvvv.eu/b/templates/ottch/telekafe.png,EPGX,telekafe,0
+mamonttv,Мамонт,Развлекательные,Мамонт,https://mvvv.eu/b/templates/ottch/mamonttv.png,EPGX,mamonttv,0
+gags-network,Gags Network HD,Развлекательные,Gags Network HD,https://mvvv.eu/b/templates/ottch/gags-network.png,EPGX,gags-network,0
+kvn-tv,КВН ТВ,Развлекательные,КВН ТВ,https://mvvv.eu/b/templates/ottch/kvn-tv.png,EPGX,kvn-tv,0
+terra-ru,TERRA HD,Развлекательные,TERRA HD,https://mvvv.eu/b/templates/ottch/terra-ru.png,EPGX,terra-ru,0
+terra,Терра UA,Развлекательные,Терра UA,https://mvvv.eu/b/templates/ottch/tera.png,,,0
+mir-uvlecheniy,#КтоКуда,Развлекательные,#КтоКуда,https://mvvv.eu/b/templates/ottch/mir-uvlecheniy.png,EPGX,mir-uvlecheniy,0
+bobior,Бобёр,Развлекательные,Бобёр,https://mvvv.eu/b/templates/ottch/bober.png,EPGX,bobior,0
+uspex,Успех,Развлекательные,Успех,https://mvvv.eu/b/templates/ottch/uspex.png,EPGX,uspex,0
+doktor,Доктор HD,Развлекательные,Доктор HD,https://mvvv.eu/b/templates/ottch/doktor.png,EPGX,doktor,0
+psixologia-21,Психология 21,Развлекательные,Психология 21,https://mvvv.eu/b/templates/ottch/psixologia-21.png,EPGX,psixologia-21,0
+zdorovoe-tv,Здоровое ТВ HD,Развлекательные,Здоровое ТВ HD,https://mvvv.eu/b/templates/ottch/zdorovoe-tv.png,EPGX,zdorovoe-tv,0
+ege-tv,ЕГЭ,Развлекательные,ЕГЭ,https://mvvv.eu/b/templates/ottch/ege-tv.png,EPGX,ege-tv,0
+prodvizhenie,Продвижение,Развлекательные,Продвижение,https://mvvv.eu/b/templates/ottch/prodvizhenie.png,EPGX,prodvizhenie,0
+tri-angela,Три Ангела,Развлекательные,Три Ангела,https://mvvv.eu/b/templates/ottch/tri-angela.png,EPGX,tri-angela,0
+fashion-tv,Fashion TV HD,Развлекательные,Fashion TV HD,https://mvvv.eu/b/templates/ottch/fashion-tv.png,EPGX,fashion-tv,0
+world-fashion-channel,World Fashion Channel,Развлекательные,World Fashion Channel,https://mvvv.eu/b/templates/ottch/world-fashion-channel.png,EPGX,world-fashion-channel,0
+shop-n-show,Shop&Show,Развлекательные,Shop&Show,https://mvvv.eu/b/templates/ottch/shop-n-show.png,,,0
+shopping-live,Shopping Live,Развлекательные,Shopping Live,https://mvvv.eu/b/templates/ottch/shopping-live.png,EPGX,shopping-live,0
+yuvelirochka,Ювелирочка,Развлекательные,Ювелирочка,https://mvvv.eu/b/templates/ottch/yuvelirochka.png,EPGX,yuvelirochka,0
+anekdottv,Анекдот ТВ,Развлекательные,Анекдот ТВ,https://mvvv.eu/b/templates/ottch/anekdottv.png,EPGX,anekdottv,0
+womens-magazine,Woman's Magazine,Развлекательные,Woman's Magazine,https://mvvv.eu/b/templates/ottch/womens-magazine.png,EPGX,womens-magazine,0
+english-club-tv,English Club TV HD,Развлекательные,English Club TV HD,https://mvvv.eu/b/templates/ottch/englishclub.png,EPGX,english-club-tv,0
+oxotnik-i-rybolov-int,Охотник и рыболов Международный HD,Развлекательные,Охотник и рыболов Международный HD,https://mvvv.eu/b/templates/ottch/oxotnik-i-rybolov-int.png,EPGX,oxotnik-i-rybolov-int,0
+dikaya-oxota-hd,Дикая охота HD,Развлекательные,Дикая охота HD,https://mvvv.eu/b/templates/ottch/dikaya-oxota-hd.png,EPGX,dikaya-oxota-hd,0
+dikaya-rybalka-hd,Дикая рыбалка HD,Развлекательные,Дикая рыбалка HD,https://mvvv.eu/b/templates/ottch/dikaya-rybalka-hd.png,EPGX,dikaya-rybalka-hd,0
+h2,H2 HD,Развлекательные,H2 HD,https://mvvv.eu/b/templates/ottch/h2.png,EPGX,h2,0
+viasat-nature-history-hd,viju+ Planet HD,Развлекательные,viju+ Planet HD,https://mvvv.eu/b/templates/ottch/viasat-nature-history-hd.png,EPGX,viasat-nature-history-hd,0
+insight-ultra-hd,Insight HD,Развлекательные,Insight HD,https://mvvv.eu/b/templates/ottch/insight-ultra-hd.png,EPGX,insight-ultra-hd,0
+v-mire-zhivotnyx-hd,В мире животных HD,Развлекательные,В мире животных HD,https://mvvv.eu/b/templates/ottch/v-mire-zhivotnyx.png,EPGX,v-mire-zhivotnyx-hd,0
+hgtv,HGTV Home & Garden HD,Развлекательные,HGTV Home & Garden HD,https://mvvv.eu/b/templates/ottch/hgtv.png,EPGX,hgtv,0
+tararam,Тарарам! HD,Развлекательные,Тарарам! HD,https://mvvv.eu/b/templates/ottch/tararam.png,EPGX,tararam,0
+eureka-hd,Первый Космический HD,Развлекательные,Первый Космический HD,https://mvvv.eu/b/templates/ottch/eureka-hd.png,EPGX,eureka-hd,0
+food-network-eu,Food Network Европа HD,Развлекательные,Food Network Европа HD,https://mvvv.eu/b/templates/ottch/food-network-eu.png,EPGX,food-network-eu,0
+appetitny,Аппетитный HD,Развлекательные,Аппетитный HD,https://mvvv.eu/b/templates/ottch/appetitny.png,EPGX,appetitny,0
+eda-hd,Еда Премиум HD,Развлекательные,Еда Премиум HD,https://mvvv.eu/b/templates/ottch/eda-hd.png,EPGX,eda-hd,0
+yosso-food,YOSSO Food HD,Развлекательные,YOSSO Food HD,https://mvvv.eu/b/templates/ottch/yosso-food.png,EPGX,yosso-food,0
+yosso-science,YOSSO Science HD,Развлекательные,YOSSO Science HD,https://mvvv.eu/b/templates/ottch/yosso-science.png,EPGX,yosso-science,0
+yosso-nature,YOSSO Nature HD,Развлекательные,YOSSO Nature HD,https://mvvv.eu/b/templates/ottch/yosso-nature.png,EPGX,yosso-nature,0
+yosso-travel,YOSSO Travel HD,Развлекательные,YOSSO Travel HD,https://mvvv.eu/b/templates/ottch/yosso-travel.png,EPGX,yosso-travel,0
+poliottv,Полёт ТВ HD,Развлекательные,Полёт ТВ HD,https://mvvv.eu/b/templates/ottch/poliottv.png,EPGX,poliottv,0
+glazami-turista,Глазами туриста HD,Развлекательные,Глазами туриста HD,https://mvvv.eu/b/templates/ottch/glazami-turista.png,EPGX,glazami-turista,0
+planeta-hd,Планета HD,Развлекательные,Планета HD,https://mvvv.eu/b/templates/ottch/planeta-hd.png,EPGX,moya-planeta,0
+curiosity-stream,Curiosity Stream HD,Развлекательные,Curiosity Stream HD,https://mvvv.eu/b/templates/ottch/curiosity-stream.png,EPGX,curiosity-stream,0
+akwatv,Аква ТВ HD,Развлекательные,Аква ТВ HD,https://mvvv.eu/b/templates/ottch/akwatv.png,EPGX,akwatv,0
+vkus,Вкус HD,Развлекательные,Вкус HD,https://mvvv.eu/b/templates/ottch/vkus.png,EPGX,vkus,0
+usadba,Усадьба HD,Развлекательные,Усадьба HD,https://mvvv.eu/b/templates/ottch/usadba.png,EPGX,usadba,0
+prikluchenia-hd,Приключения HD,Развлекательные,Приключения HD,https://mvvv.eu/b/templates/ottch/prikluchenia-hd.png,EPGX,prikluchenia-hd,0
+hd-life,HD Life HD,Развлекательные,HD Life HD,https://mvvv.eu/b/templates/ottch/hd-life.png,EPGX,hd-life,0
+arsenaltv,Арсенал HD,Развлекательные,Арсенал HD,https://mvvv.eu/b/templates/ottch/arsenaltv.png,EPGX,arsenaltv,0
+epic,Epic HD,Развлекательные,Epic HD,https://mvvv.eu/b/templates/ottch/epic.png,EPGX,epic,0
+russky-ekstrim,REX HD,Развлекательные,REX HD,https://mvvv.eu/b/templates/ottch/russky-ekstrim.png,EPGX,russky-ekstrim,0
+tancuj,Танцуй! HD,Развлекательные,Танцуй! HD,https://mvvv.eu/b/templates/ottch/tancuj.png,,,0
+big-planet,Big Planet HD,Развлекательные,Big Planet HD,https://mvvv.eu/b/templates/ottch/big-planet.png,EPGX,big-planet,0
+mir-vokrug,Мир вокруг HD,Развлекательные,Мир вокруг HD,https://mvvv.eu/b/templates/ottch/mir-vokrug.png,EPGX,mir-vokrug,0
+ocean-tv,Ocean TV HD,Развлекательные,Ocean TV HD,https://mvvv.eu/b/templates/ottch/ocean-tv.png,EPGX,ocean-tv,0
+moto-drive,Мото Драйв ТВ HD,Развлекательные,Мото Драйв ТВ HD,https://mvvv.eu/b/templates/ottch/moto-drive.png,EPGX,moto-drive,0
+the-explorers,The Explorers HD,Развлекательные,The Explorers HD,https://mvvv.eu/b/templates/ottch/the-explorers.png,EPGX,the-explorers,0
+neizvestnaya-rosia,Неизвестная Россия HD,Развлекательные,Неизвестная Россия HD,https://mvvv.eu/b/templates/ottch/neizvestnaya-rosia.png,EPGX,neizvestnaya-rosia,0
+konny-mir,Конный мир HD,Развлекательные,Конный мир HD,https://mvvv.eu/b/templates/ottch/konny-mir.png,,,0
+zal-suda,Зал суда HD,Развлекательные,Зал суда HD,https://mvvv.eu/b/templates/ottch/zal-suda.png,EPGX,zal-suda,0
+bolshaya-azia,Большая Азия HD,Развлекательные,Большая Азия HD,https://mvvv.eu/b/templates/ottch/bolshaya-azia.png,EPGX,bolshaya-azia,0
+kluch,Ключ HD,Развлекательные,Ключ HD,https://mvvv.eu/b/templates/ottch/kluch.png,EPGX,kluch,0
+fashion-one-hd,Fashion One HD,Развлекательные,Fashion One HD,https://mvvv.eu/b/templates/ottch/fashion-one-hd.png,EPGX,fashion-one,0
+zhivaya-priroda,Живая природа HD,Развлекательные,Живая природа HD,https://mvvv.eu/b/templates/ottch/zhivaya-priroda.png,EPGX,zhivaya-priroda,0
+lapki-live,Лапки Live HD,Развлекательные,Лапки Live HD,https://mvvv.eu/b/templates/ottch/lapki-live.png,EPGX,lapki-live,0
+zhivi-aktivno,Живи Активно HD,Развлекательные,Живи Активно HD,https://mvvv.eu/b/templates/ottch/zhivi-aktivno.png,EPGX,zhivi-aktivno,0
+nauchpop,Научпоп HD,Развлекательные,Научпоп HD,https://mvvv.eu/b/templates/ottch/nauchpop.png,EPGX,nauchpop,0
+neizvestnaya-planeta,Неизвестная планета HD,Развлекательные,Неизвестная планета HD,https://mvvv.eu/b/templates/ottch/neizvestnaya-planeta.png,EPGX,neizvestnaya-planeta,0
+muzyka-pervogo,Музыка Первого,Музыкальные,Музыка Первого,https://mvvv.eu/b/templates/ottch/muzyka-pervogo.png,EPGX,muzyka-pervogo,0
+muztv,Муз-ТВ HD,Музыкальные,Муз-ТВ HD,https://mvvv.eu/b/templates/ottch/muztv.png,EPGX,muztv,0
+bridge-tv,Bridge TV HD,Музыкальные,Bridge TV HD,https://mvvv.eu/b/templates/ottch/bridge-tv.png,EPGX,bridge-tv,0
+bridge-tv-classic,BRIDGE Classic HD,Музыкальные,BRIDGE Classic HD,https://mvvv.eu/b/templates/ottch/bridge-tv-classic.png,EPGX,bridge-tv-classic,0
+bridge-tv-ruxit,BRIDGE Русский Хит HD,Музыкальные,BRIDGE Русский Хит HD,https://mvvv.eu/b/templates/ottch/bridge-tv-ruxit.png,EPGX,bridge-tv-ruxit,0
+vostok-tv,Восток ТВ,Музыкальные,Восток ТВ,https://mvvv.eu/b/templates/ottch/vostok-tv.png,EPGX,vostok-tv,0
+o2tv,О2ТВ HD,Музыкальные,О2ТВ HD,https://mvvv.eu/b/templates/ottch/o2tv.png,EPGX,o2tv,0
+bridge-tv-fresh,Bridge TV Fresh HD,Музыкальные,Bridge TV Fresh HD,https://mvvv.eu/b/templates/ottch/bridge-tv-fresh.png,EPGX,bridge-tv-fresh,0
+bridge-tv-shlager,Bridge TV Шлягер,Музыкальные,Bridge TV Шлягер,https://mvvv.eu/b/templates/ottch/bridge-tv-shlager.png,EPGX,bridge-tv-shlager,0
+bridge-tv-dance,Bridge TV HITS HD,Музыкальные,Bridge TV HITS HD,https://mvvv.eu/b/templates/ottch/bridge-tv-dance.png,EPGX,bridge-tv-dance,0
+bridge-tv-rock,Bridge TV Rock HD,Музыкальные,Bridge TV Rock HD,https://mvvv.eu/b/templates/ottch/bridge-tv-rock.png,EPGX,bridge-tv-rock,0
+la-minor,Ля-минор,Музыкальные,Ля-минор,https://mvvv.eu/b/templates/ottch/la-minor.png,EPGX,la-minor,0
+musicbox,Music Box Gold,Музыкальные,Music Box Gold,https://mvvv.eu/b/templates/ottch/musicbox.png,EPGX,musicbox,0
+m1-ua,М1 HD,Музыкальные,М1 HD,https://mvvv.eu/b/templates/ottch/m1-ua.png,EPGX,m1-ua,0
+m2-ua,М2 HD,Музыкальные,М2 HD,https://mvvv.eu/b/templates/ottch/m2-ua.png,EPGX,m2-ua,0
+mcm-top,MCM Top,Музыкальные,MCM Top,https://mvvv.eu/b/templates/ottch/mcm-top.png,EPGX,mcm-top,0
+zhara,Жара HD,Музыкальные,Жара HD,https://mvvv.eu/b/templates/ottch/zhara.png,EPGX,zhara,0
+ru-tv,RU.TV HD,Музыкальные,RU.TV HD,https://mvvv.eu/b/templates/ottch/ru-tv.png,EPGX,ru-tv,0
+shanson-tv,Шансон-ТВ,Музыкальные,Шансон-ТВ,https://mvvv.eu/b/templates/ottch/shanson-tv.png,EPGX,shanson-tv,0
+tnt-music,ТНТ-Music,Музыкальные,ТНТ-Music,https://mvvv.eu/b/templates/ottch/tnt-music.png,EPGX,tnt-music,0
+muzykamodatv,ММТВ,Музыкальные,ММТВ,https://mvvv.eu/b/templates/ottch/muzykamodatv.png,EPGX,muzykamodatv,0
+1hd,1HD HD,Музыкальные,1HD HD,https://mvvv.eu/b/templates/ottch/1hd_music.png,EPGX,1hd,0
+eu-music,EU.Music HD,Музыкальные,EU.Music HD,https://mvvv.eu/b/templates/ottch/eumusic.png,EPGX,eu-music,0
+aiva,AIVA HD,Музыкальные,AIVA HD,https://mvvv.eu/b/templates/ottch/aiva.png,EPGX,aiva,0
+viva-polska,VIVA HD,Музыкальные,VIVA HD,https://mvvv.eu/b/templates/ottch/viva-polska.png,UA1,Viva.Latino.[UA-RU].ua,0
+viva-rus,VIVA Russia HD,Музыкальные,VIVA Russia HD,https://mvvv.eu/b/templates/ottch/viva-rus.png,EPGX,viva-rus,0
+jazz-jazz,Jazz Jazz HD,Музыкальные,Jazz Jazz HD,https://mvvv.eu/b/templates/ottch/jazz-jazz.png,EPGX,jazz-jazz,0
+song-tv-ru,Song TV Russia HD,Музыкальные,Song TV Russia HD,https://mvvv.eu/b/templates/ottch/song-tv-ru.png,EPGX,song-tv-ru,0
+mtv-europe,MTV Poland HD,Музыкальные,MTV Poland HD,https://mvvv.eu/b/templates/ottch/mtv-europe.png,EPGX,mtv-europe,0
+classic-music,Classic Music HD,Музыкальные,Classic Music HD,https://mvvv.eu/b/templates/ottch/classic-music.png,EPGX,classic-music,0
+trace-urban,Trace Urban HD,Музыкальные,Trace Urban HD,https://mvvv.eu/b/templates/ottch/trace-urban.png,EPGX,trace-urban,0
+deluxe-music,Deluxe Music HD,Музыкальные,Deluxe Music HD,https://mvvv.eu/b/templates/ottch/deluxe-music.png,,,0
+bridge-hd,Bridge Deluxe HD,Музыкальные,Bridge Deluxe HD,https://mvvv.eu/b/templates/ottch/bridge-hd.png,EPGX,bridge-hd,0
+bridge-tv-etno,Bridge TV Этно HD,Музыкальные,Bridge TV Этно HD,https://mvvv.eu/b/templates/ottch/bridge-tv-etno.png,EPGX,bridge-tv-etno,0
+europa-plus-tv,Europa Plus TV HD,Музыкальные,Europa Plus TV HD,https://mvvv.eu/b/templates/ottch/europa-plus-tv.png,EPGX,europa-plus-tv,0
+matur-tv,Матур ТВ HD,Музыкальные,Матур ТВ HD,https://mvvv.eu/b/templates/ottch/matur-tv.png,EPGX,matur-tv,0
+polsat-music,Polsat Music HD,Музыкальные,Polsat Music HD,https://mvvv.eu/b/templates/ottch/polsat-music.png,EPGX,polsat-music,0
+song-tv,Song TV Armenia HD,Музыкальные,Song TV Armenia HD,https://mvvv.eu/b/templates/ottch/song-tv.png,EPGX,song-tv,0
+yosso-musichits,YOSSO TV Music Hits HD,Музыкальные,YOSSO TV Music Hits HD,https://mvvv.eu/b/templates/ottch/yosso-musichits.png,EPGX,yosso-musichits,0
+c-live,Citrus Live HD,Музыкальные,Citrus Live HD,https://mvvv.eu/b/templates/ottch/c-live.png,EPGX,c-live,0
+match-tv,Матч! HD,Спорт,Матч! HD,https://mvvv.eu/b/templates/ottch/match.png,EPGX,match-tv,0
+match-arena,Матч! Арена HD,Спорт,Матч! Арена HD,https://mvvv.eu/b/templates/ottch/match-arena.png,EPGX,match-arena,0
+match-football1,Матч! Футбол 1 HD,Спорт,Матч! Футбол 1 HD,https://mvvv.eu/b/templates/ottch/match-football-1.png,EPGX,match-football1,0
+match-football2,Матч! Футбол 2 HD,Спорт,Матч! Футбол 2 HD,https://mvvv.eu/b/templates/ottch/match-football-2.png,EPGX,match-football2,0
+match-football3,Матч! Футбол 3 HD,Спорт,Матч! Футбол 3 HD,https://mvvv.eu/b/templates/ottch/match-football-3.png,EPGX,match-football3,0
+match-nash-sport,Матч! Страна HD,Спорт,Матч! Страна HD,https://mvvv.eu/b/templates/ottch/match-nash-sport.png,EPGX,match-nash-sport,0
+match-igra,Матч! Игра HD,Спорт,Матч! Игра HD,https://mvvv.eu/b/templates/ottch/match-igra.png,EPGX,match-igra,0
+match-planeta,Матч! Планета,Спорт,Матч! Планета,https://mvvv.eu/b/templates/ottch/match-planeta.png,EPGX,match-planeta,0
+match-premier,Матч! Премьер HD,Спорт,Матч! Премьер HD,https://mvvv.eu/b/templates/ottch/match-premiere.png,EPGX,match-premier,0
+match-boets,Матч! Боец HD,Спорт,Матч! Боец HD,https://mvvv.eu/b/templates/ottch/match-boec.png,EPGX,match-boets,0
+football-ru,Футбол HD,Спорт,Футбол HD,https://mvvv.eu/b/templates/ottch/futbol.png,EPGX,football-ru,0
+eurosport1,Eurosport 1 HD,Спорт,Eurosport 1 HD,https://mvvv.eu/b/templates/ottch/eurosport1.png,EPGX,eurosport1,0
+eurosport2,Eurosport 2 HD,Спорт,Eurosport 2 HD,https://mvvv.eu/b/templates/ottch/eurosport2.png,EPGX,eurosport2,0
+sport1-ua,Спорт 1 Украина,Спорт,Спорт 1 Украина,https://mvvv.eu/b/templates/ottch/sport1ua.png,EPGX,sport1-ua,0
+sport2-ua,Спорт 2 Украина,Спорт,Спорт 2 Украина,https://mvvv.eu/b/templates/ottch/sport2ua.png,EPGX,sport2-ua,0
+kxl,КХЛ ТВ HD,Спорт,КХЛ ТВ HD,https://mvvv.eu/b/templates/ottch/kxl.png,EPGX,kxl,0
+m1global,MMA-TV HD,Спорт,MMA-TV HD,https://mvvv.eu/b/templates/ottch/m1global.png,EPGX,m1global,0
+box-tv,Бокс ТВ,Спорт,Бокс ТВ,https://mvvv.eu/b/templates/ottch/box-tv.png,EPGX,box-tv,0
+extreme-sports,Extreme sports,Спорт,Extreme sports,https://mvvv.eu/b/templates/ottch/extreme-sports.png,EPGX,extreme-sports,0
+mir-basketbola,Мир баскетбола HD,Спорт,Мир баскетбола HD,https://mvvv.eu/b/templates/ottch/mir-basketbola.png,,,0
+megogo-sport,Megogo Спорт HD,Спорт,Megogo Спорт HD,https://mvvv.eu/b/templates/ottch/megogo-sport.png,EPGX,megogo-sport,0
+okko-football,Окко.Футбол HD,Спорт,Окко.Футбол HD,https://mvvv.eu/b/templates/ottch/okko-football.png,EPGX,okko-football,0
+fightclub,Fight Club HD,Спорт,Fight Club HD,https://mvvv.eu/b/templates/ottch/fightclub.png,EPGX,fightclub,0
+nba-tv,NBA TV HD,Спорт,NBA TV HD,https://mvvv.eu/b/templates/ottch/nba-tv.png,EPGX,nba-tv,0
+setanta-sports,Setanta Sports 1 HD,Спорт,Setanta Sports 1 HD,https://mvvv.eu/b/templates/ottch/setanta-sports.png,EPGX,setanta-sports,0
+setanta-sports-plus,Setanta Sports 2 HD,Спорт,Setanta Sports 2 HD,https://mvvv.eu/b/templates/ottch/setanta-sports-plus.png,EPGX,setanta-sports-plus,0
+setanta1-by,Setanta Sports 1 Беларусь HD,Спорт,Setanta Sports 1 Беларусь HD,https://mvvv.eu/b/templates/ottch/setanta1-by.png,,,0
+setanta-ua,Setanta Sports UA HD,Спорт,Setanta Sports UA HD,https://mvvv.eu/b/templates/ottch/setanta-sports-ua.png,EPGX,setanta-ua,0
+setanta-plus-ua,Setanta Sports+ UA HD,Спорт,Setanta Sports+ UA HD,https://mvvv.eu/b/templates/ottch/setanta-plus-ua.png,EPGX,setanta-plus-ua,0
+setanta-kz,Setanta Казахстан HD,Спорт,Setanta Казахстан HD,https://mvvv.eu/b/templates/ottch/setanta-sports.png,EPGX,setanta-kz,0
+setanta1-ge,Setanta Sports 1 Georgia HD,Спорт,Setanta Sports 1 Georgia HD,https://mvvv.eu/b/templates/ottch/setanta1-ge.png,EPGX,setanta1-ge,0
+setanta2-ge,Setanta Sports 2 Georgia HD,Спорт,Setanta Sports 2 Georgia HD,https://mvvv.eu/b/templates/ottch/setanta2-ge.png,EPGX,setanta2-ge,0
+setanta3-ge,Setanta Sports 3 Georgia HD,Спорт,Setanta Sports 3 Georgia HD,https://mvvv.eu/b/templates/ottch/setanta3-ge.png,EPGX,setanta3-ge,0
+sport3-ua,Спорт 3 Украина HD,Спорт,Спорт 3 Украина HD,https://mvvv.eu/b/templates/ottch/sport3-ua.png,EPGX,sport3-ua,0
+upltv,UPL.TV HD,Спорт,UPL.TV HD,https://mvvv.eu/b/templates/ottch/upltv.png,EPGX,upltv,0
+voleybol,Волейбол HD,Спорт,Волейбол HD,https://mvvv.eu/b/templates/ottch/voleybol.png,EPGX,voleybol,0
+sportivny,Спортивный HD,Спорт,Спортивный HD,https://mvvv.eu/b/templates/ottch/sportivny.png,EPGX,sportivny,0
+footbolny,Футбольный HD,Спорт,Футбольный HD,https://mvvv.eu/b/templates/ottch/footbolny.png,EPGX,footbolny,0
+xokkejny,Хоккейный HD,Спорт,Хоккейный HD,https://mvvv.eu/b/templates/ottch/xokkejny.png,EPGX,xokkejny,0
+kxl-hd,КХЛ Prime HD,Спорт,КХЛ Prime HD,https://mvvv.eu/b/templates/ottch/kxl-hd.png,EPGX,kxl-hd,0
+trace-sport-stars,Trace Sport Stars HD,Спорт,Trace Sport Stars HD,https://mvvv.eu/b/templates/ottch/trace-sport-stars.png,EPGX,trace-sport-stars,0
+viasat-sport-hd,viju+ Sport HD,Спорт,viju+ Sport HD,https://mvvv.eu/b/templates/ottch/viasat-sport-hd.png,EPGX,viasat-sport,0
+start,Старт HD,Спорт,Старт HD,https://mvvv.eu/b/templates/ottch/start.png,EPGX,start,0
+start-triumf,Старт Триумф HD,Спорт,Старт Триумф HD,https://mvvv.eu/b/templates/ottch/start-triumf.png,EPGX,start-triumf,0
+sportmaster-tv,Бум HD,Спорт,Бум HD,https://mvvv.eu/b/templates/ottch/sportmaster-tv.png,EPGX,sportmaster-tv,0
+xsport-ua,Xsport HD,Спорт,Xsport HD,https://mvvv.eu/b/templates/ottch/xsport-ua.png,,,0
+xsport-plus-ua,Xsport+ HD,Спорт,Xsport+ HD,https://mvvv.eu/b/templates/ottch/xsport-plus-ua.png,,,0
+sila,Сила HD,Спорт,Сила HD,https://mvvv.eu/b/templates/ottch/sila.png,EPGX,sila,0
+ufc,Удар HD,Спорт,Удар HD,https://mvvv.eu/b/templates/ottch/ufc.png,EPGX,ufc,0
+rtr-belarus,РТР-Беларусь,Белоруссия,РТР-Беларусь,https://mvvv.eu/b/templates/ottch/rtr-belarus.png,EPGX,rtr-belarus,0
+belarus24,Беларусь-24 HD,Белоруссия,Беларусь-24 HD,https://mvvv.eu/b/templates/ottch/belarus24.png,EPGX,belarus24,0
+stv-by,СТВ Беларусь HD,Белоруссия,СТВ Беларусь HD,https://mvvv.eu/b/templates/ottch/stv-by.png,EPGX,stv-by,0
+belros,БелРос,Белоруссия,БелРос,https://mvvv.eu/b/templates/ottch/belros100.png,EPGX,sojuzny,0
+belsat,Белсат ТВ,Белоруссия,Белсат ТВ,https://mvvv.eu/b/templates/ottch/belsat.png,EPGX,belsat,0
+belarus1,Беларусь 1 HD,Белоруссия,Беларусь 1 HD,https://mvvv.eu/b/templates/ottch/belarus1.png,EPGX,belarus1,0
+belarus2,Беларусь 2 HD,Белоруссия,Беларусь 2 HD,https://mvvv.eu/b/templates/ottch/belarus2.png,EPGX,belarus2,0
+belarus3,Беларусь 3 HD,Белоруссия,Беларусь 3 HD,https://mvvv.eu/b/templates/ottch/belarus3.png,EPGX,belarus3,0
+belarus5,Беларусь 5 HD,Белоруссия,Беларусь 5 HD,https://mvvv.eu/b/templates/ottch/belarus5.png,EPGX,belarus5,0
+ont-by,ОНТ HD,Белоруссия,ОНТ HD,https://mvvv.eu/b/templates/ottch/ont-by.png,EPGX,ont-by,0
+8kanal-by,8 канал Беларусь HD,Белоруссия,8 канал Беларусь HD,https://mvvv.eu/b/templates/ottch/8_by.png,EPGX,8kanal-by,0
+vremia-n,Время Н,Новости,Время Н,https://mvvv.eu/b/templates/ottch/vremia-n.jpg,EPGX,vremia-n,0
+newsnetwork,NewsNetwork UA,Новости,NewsNetwork UA,https://mvvv.eu/b/templates/ottch/newsnetwork-ua.png,,,0
+ldpr-tv,ЛДПР ТВ,Новости,ЛДПР ТВ,https://mvvv.eu/b/templates/ottch/ldpr-tv.png,EPGX,ldpr-tv,0
+euronews,EuroNews,Новости,EuroNews,https://mvvv.eu/b/templates/ottch/euronews.png,EPGX,euronews,0
+cgtn,CGTN Русский,Новости,CGTN Русский,https://mvvv.eu/b/templates/ottch/cgtn.png,EPGX,cgtn,0
+rbk,РБК HD,Новости,РБК HD,https://mvvv.eu/b/templates/ottch/rbk.png,EPGX,rbk,0
+rzhd-tv,РЖД ТВ,Новости,РЖД ТВ,https://mvvv.eu/b/templates/ottch/rzhd-tv.png,EPGX,rzhd-tv,0
+360-news,360° Новости HD,Новости,360° Новости HD,https://mvvv.eu/b/templates/ottch/360-news.png,EPGX,360-news,0
+cnn,CNN,Новости,CNN,https://mvvv.eu/b/templates/ottch/cnn.png,EPGX,cnn,0
+bbc,BBC,Новости,BBC,https://mvvv.eu/b/templates/ottch/bbc.png,EPGX,bbc,0
+pro-business,Про Бизнес,Новости,Про Бизнес,https://mvvv.eu/b/templates/ottch/pro-business.png,EPGX,pro-business,0
+izvestia,Известия HD,Новости,Известия HD,https://mvvv.eu/b/templates/ottch/izvestia.png,EPGX,izvestia,0
+nastoyaschee-vremia,Настоящее время HD,Новости,Настоящее время HD,https://mvvv.eu/b/templates/ottch/nastoiaschee-vremia.png,EPGX,nastoyaschee-vremia,0
+osn,Общественная служба новостей HD,Новости,Общественная служба новостей HD,https://mvvv.eu/b/templates/ottch/osn.png,,,0
+rt-america,RT America,English,RT America,https://mvvv.eu/b/templates/ottch/rt-america.png,,,0
+arirang,Arirang,English,Arirang,https://mvvv.eu/b/templates/ottch/arirang.png,EPGX,arirang,0
+fox-sport-1,Fox Sport 1 HD,English,Fox Sport 1 HD,https://mvvv.eu/b/templates/ottch/fox-sport-1.png,,,0
+fox-sport-2,Fox Sport 2 HD,English,Fox Sport 2 HD,https://mvvv.eu/b/templates/ottch/fox-sport-2.png,,,0
+bloomberg,Bloomberg HD,English,Bloomberg HD,https://mvvv.eu/b/templates/ottch/bloomberg.png,EPGX,bloomberg,0
+aljazeera-en,Aljazeera English HD,English,Aljazeera English HD,https://mvvv.eu/b/templates/ottch/aljazeera-en.png,,,0
+nfl,NFL HD,English,NFL HD,https://mvvv.eu/b/templates/ottch/nfl.png,,,0
+ngtv-us,HGTV HD,English,HGTV HD,https://mvvv.eu/b/templates/ottch/ngtv-us.png,EPGX,hgtv,0
+rtd-hd,RTД HD,English,RTД HD,https://mvvv.eu/b/templates/ottch/rtd-hd.png,EPGX,rtd-ru,0
+tnt-us,TNT USA HD,English,TNT USA HD,https://mvvv.eu/b/templates/ottch/tnt-us.png,,,0
+redbull-tv,Red Bull TV HD,English,Red Bull TV HD,https://mvvv.eu/b/templates/ottch/redbull-tv.png,EPGX,red-bull-tv,0
+tbs,TBS US HD,English,TBS US HD,https://mvvv.eu/b/templates/ottch/tbs.png,,,0
+RO: Eurosport 1 HD,Eurosport 1 HD,Румыния,Eurosport 1 HD,https://mvvv.eu/b/templates/ottch/ro: eurosport 1 hd.png,EPGX,eurosport1,0
+RO: Eurosport 2 HD,Eurosport 2 HD,Румыния,Eurosport 2 HD,https://mvvv.eu/b/templates/ottch/ro: eurosport 2 hd.png,EPGX,eurosport2,0
+RO: Digi 24,Digi 24 HD,Румыния,Digi 24 HD,https://mvvv.eu/b/templates/ottch/ro: digi 24.png,RO1,Digi.24.ro,0
+tvr1,TVR1 HD,Румыния,TVR1 HD,https://mvvv.eu/b/templates/ottch/tvr1.png,EPGX,tvr1,0
+antena1hd-ro,Antena 1 HD,Румыния,Antena 1 HD,https://mvvv.eu/b/templates/ottch/antena1hd-ro.png,EPGX,antena1hd-ro,0
+RO: Antena 3 HD,Antena 3 HD,Румыния,Antena 3 HD,https://mvvv.eu/b/templates/ottch/ro: antena 3 hd.png,,,0
+RO: Antena Stars,Antena Stars HD,Румыния,Antena Stars HD,https://mvvv.eu/b/templates/ottch/ro: antena stars.png,RO1,Antena.Stars.ro,0
+pro-arena,Pro Arena HD,Румыния,Pro Arena HD,https://mvvv.eu/b/templates/ottch/pro-arena.png,EPGX,pro-arena,0
+digisport1,DIGI Sport 1 HD,Румыния,DIGI Sport 1 HD,https://mvvv.eu/b/templates/ottch/digisport1.png,EPGX,digisport1,0
+digisport2,DIGI Sport 2 HD,Румыния,DIGI Sport 2 HD,https://mvvv.eu/b/templates/ottch/digisport2.png,EPGX,digisport2,0
+digisport3,DIGI Sport 3 HD,Румыния,DIGI Sport 3 HD,https://mvvv.eu/b/templates/ottch/digisport3.png,EPGX,digisport3,0
+digisport4,DIGI Sport 4 HD,Румыния,DIGI Sport 4 HD,https://mvvv.eu/b/templates/ottch/digisport4.png,EPGX,digisport4,0
+prima-sport-1,Prima Sport 1 HD,Румыния,Prima Sport 1 HD,https://mvvv.eu/b/templates/ottch/prima-sport-1.png,EPGX,prima-sport-1,0
+prima-sport-2,Prima Sport 2 HD,Румыния,Prima Sport 2 HD,https://mvvv.eu/b/templates/ottch/prima-sport-2.png,EPGX,prima-sport-2,0
+digi-life-ro,Digi Life HD,Румыния,Digi Life HD,https://mvvv.eu/b/templates/ottch/digi-life-ro.png,RO1,Digi.Life.ro,0
+RO: Happy Channel HD,Happy Channel HD,Румыния,Happy Channel HD,https://mvvv.eu/b/templates/ottch/ro: happy channel hd.png,RO1,Happy.Channel.HD.ro,0
+RO: AXN,AXN HD,Румыния,AXN HD,https://mvvv.eu/b/templates/ottch/ro: axn.png,EPGX,axn-pl,0
+RO: Cinemax,Cinemax HD,Румыния,Cinemax HD,https://mvvv.eu/b/templates/ottch/ro: cinemax.png,EPGX,cinemax,0
+RO: HBO HD,HBO HD,Румыния,HBO HD,https://mvvv.eu/b/templates/ottch/ro: hbo hd.png,EPGX,hbo-hd,0
+RO: HBO 2,HBO 2 HD,Румыния,HBO 2 HD,https://mvvv.eu/b/templates/ottch/ro: hbo 2.png,EPGX,hbo2-hd,0
+RO: HBO 3 HD,HBO 3 HD,Румыния,HBO 3 HD,https://mvvv.eu/b/templates/ottch/ro: hbo 3 hd.png,EPGX,hbo3-hd,0
+RO: Film Now,Film Now HD,Румыния,Film Now HD,https://mvvv.eu/b/templates/ottch/ro: film now.png,RO1,Film.Now.ro,0
+filmbox-extra-ro,FilmBox Extra HD,Румыния,FilmBox Extra HD,https://mvvv.eu/b/templates/ottch/filmbox-extra-ro.png,RO1,FilmBox.Extra.HD.ro,0
+e-entertaiment-ro,E! Entertainment HD,Румыния,E! Entertainment HD,https://mvvv.eu/b/templates/ottch/e-entertaiment-ro.png,EPGX,e-entertaiment-pl,0
+history-ro,History HD,Румыния,History HD,https://mvvv.eu/b/templates/ottch/history-ro.png,EPGX,history,0
+hgtv-ro,HGTV HD,Румыния,HGTV HD,https://mvvv.eu/b/templates/ottch/hgtv-ro.png,EPGX,hgtv,0
+RO: Viasat Nature,Viasat Nature HD,Румыния,Viasat Nature HD,https://mvvv.eu/b/templates/ottch/ro: viasat nature.png,EPGX,viasat-nature,0
+RO: Digi Animal World,Digi Animal World HD,Румыния,Digi Animal World HD,https://mvvv.eu/b/templates/ottch/ro: digi animal world.png,RO1,Digi.Animal.World.ro,0
+RO: National Geographic,National Geographic HD,Румыния,National Geographic HD,https://mvvv.eu/b/templates/ottch/ro: national geographic.png,EPGX,national-geographic,0
+RO: Nat Geo Wild,Nat Geo Wild HD,Румыния,Nat Geo Wild HD,https://mvvv.eu/b/templates/ottch/ro: nat geo wild.png,EPGX,nat-geo-wild,0
+RO: Kanal D HD,Kanal D HD,Румыния,Kanal D HD,https://mvvv.eu/b/templates/ottch/kanald-ro.png,EPGX,kanal-d-hd,0
+kanal-d2-ro,Kanal D2 HD,Румыния,Kanal D2 HD,https://mvvv.eu/b/templates/ottch/kanal-d2-ro.png,EPGX,kanal-d2-ro,0
+acasa-ro,Acasa HD,Румыния,Acasa HD,https://mvvv.eu/b/templates/ottch/acasa-ro.png,RO1,Acasa.ro,0
+RO: ZU TV,ZU TV HD,Румыния,ZU TV HD,https://mvvv.eu/b/templates/ottch/ro: zu tv.png,RO1,ZU.TV.ro,0
+utv-ro,UTV HD,Румыния,UTV HD,https://mvvv.eu/b/templates/ottch/utv-ro.png,EPGX,utv-ro,0
+moldova-1,Moldova 1 HD,Молдова,Moldova 1 HD,https://mvvv.eu/b/templates/ottch/moldova-1.png,EPGX,moldova-1,0
+moldova-2,Moldova 2 HD,Молдова,Moldova 2 HD,https://mvvv.eu/b/templates/ottch/moldova-2.png,EPGX,moldova-2,0
