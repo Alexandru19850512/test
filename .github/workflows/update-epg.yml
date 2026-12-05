@@ -23,14 +23,16 @@ jobs:
         with:
           python-version: "3.12"
 
-      - name: Download previous epg.xml.gz for 3-day archive
+      - name: Download previous epg.xml.gz for 7-day archive
         continue-on-error: true
         env:
           GH_TOKEN: ${{ github.token }}
         run: gh release download latest -p "epg.xml.gz" --clobber
 
       - name: Build epg.xml.gz
-        run: python build_epg.py --csv channels.csv --output epg.xml.gz --refresh
+        env:
+          EPGX_URL: ${{ secrets.EPGX_URL }}
+        run: python build_epg.py --csv channels.csv --output epg.xml.gz --refresh --keep-past-days 7
 
       - name: Upload (overwrite) epg.xml.gz in Release
         env:
