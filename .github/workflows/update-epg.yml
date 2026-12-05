@@ -32,7 +32,7 @@ jobs:
       - name: Build epg.xml.gz
         env:
           EPGX_URL: ${{ secrets.EPGX_URL }}
-        run: python build_epg.py --csv channels.csv --output epg.xml.gz --refresh --keep-past-days 7
+        run: python build_epg.py --csv channels.csv --output epg.xml.gz --refresh --keep-past-days 3
 
       - name: Upload (overwrite) epg.xml.gz in Release
         env:
