@@ -13,7 +13,7 @@ from pathlib import Path
 from xml.sax.saxutils import escape
 
 DEFAULT_SOURCES = {
-    "EPGX": "https://epgx.net/epg.xml.gz",
+    "EPGX": os.environ.get("EPGX_URL") or "https://epgx.net/epg.xml.gz",
     "EPGPW_RU": "https://epg.pw/xmltv/epg_RU.xml.gz",
     "EPGPW_US": "https://epg.pw/xmltv/epg_US.xml.gz",
     "UA1": "https://epgshare01.online/epgshare01/epg_ripper_UA1.xml.gz",
@@ -62,7 +62,7 @@ def download_source(
         print(f"[cache] {name}: {target.name} ({target.stat().st_size // 1024} KB)")
         return target
 
-    print(f"[download] {name}: {url}")
+    print(f"[download] {name}: downloading...")
     req = urllib.request.Request(
         url, headers={"User-Agent": "Mozilla/5.0 (compatible; EpgBuilder/1.0)"}
     )
